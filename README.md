@@ -35,13 +35,24 @@ app is the mobile client and talks to the Spring Boot API in the repository root
 - Email confirmation card in the grown-ups area (the link opens the web app)
 - "Download a copy of our data" through the system share sheet
 - Learner cache encrypted (AES-256-GCM, key in the keystore)
+**Milestone 6 (done, see `../docs/MILESTONE-6.md`)**
+- Six letter lessons, a s t p i n, from one data file (`features/lessons/data/letters.dart`)
+  and one set of seven step screens. Route `/lesson/:lessonId`
+- Journey shows every letter; each unlocks after the one before has been practised.
+  Home and the grown-ups area suggest the next lesson with the same rule
+  (`features/lessons/application/letter_progress.dart`)
+- One sticker per letter practised
+**Milestone 7 (done, see `../docs/MILESTONE-7.md`)**
+- First reading: two blending lessons after the letters (two-sound and three-sound words),
+  content in `features/lessons/data/reading.dart`, steps in `presentation/steps/reading/`
+- The Read tile on Home opens the next reading lesson once the letters are done
 **Not built yet**
 - Subscriptions, offline lesson downloads, content admin
-- More letters, blending and decoding, stories, comprehension, writing
+- More letters and reading (sets 2 to 4, tricky words), stories, comprehension, writing
 - Recorded en-ZA audio (device text-to-speech is used for now)
 
 Content is a **draft and not yet reviewed by a literacy specialist**
-(`features/lessons/data/letter_a_content.dart`).
+(`features/lessons/data/letters.dart`). It must stay identical to `web/src/lib/letters.ts`.
 
 ## Architecture
 ```
@@ -66,7 +77,7 @@ lib/
   shared/         # reusable widgets, constants, utils
 ```
 State: **Riverpod** (`StateNotifier`). Routing: **go_router**. HTTP: **dio**. Secrets:
-**flutter_secure_storage**. Learner cache: **shared_preferences**, AES-256-GCM encrypted with a key in the keystore (`cryptography`). Export: **share_plus**, **path_provider**.
+**flutter_secure_storage**. Learner cache: **shared_preferences**, AES-256-GCM encrypted with a key in the keystore (`cryptography`). Export: **share_plus** (system share sheet on phones, download in Chrome).
 
 ## Running
 ```bash
@@ -81,6 +92,7 @@ flutter analyze
 flutter run                                                      # Android emulator: host is 10.0.2.2:8080
 flutter run --dart-define=API_BASE_URL=http://localhost:8080     # iOS simulator (default on iOS)
 flutter run --dart-define=API_BASE_URL=http://<LAN-IP>:8080      # real phone on the same Wi-Fi
+flutter run -d chrome --web-port 5175                           # Chrome: host is localhost:8080. Use port 5175, the dev backend allows it (CORS)
 flutter build apk --debug                                        # Android (verified)
 ```
 Debug builds allow plain HTTP to the local backend. Release builds are HTTPS only.

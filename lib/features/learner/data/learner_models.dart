@@ -185,15 +185,6 @@ class LearnerState {
 
   bool get onboarded => consent != null && child != null;
 
-  bool get letterADone => attempts.any((a) => a.lessonId == 'letter-a');
-
-  Outcome? get letterAOutcome {
-    for (final a in attempts.reversed) {
-      if (a.lessonId == 'letter-a') return a.outcome;
-    }
-    return null;
-  }
-
   int get pendingSync => outbox.where((e) => !e.synced).length;
 
   LearnerState copyWith({

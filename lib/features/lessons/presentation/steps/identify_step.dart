@@ -7,27 +7,25 @@ import '../../../../shared/widgets/glyph_button.dart';
 import '../../../../shared/widgets/progress_dots.dart';
 import '../../../../shared/widgets/prompt_bubble.dart';
 import '../../../../shared/widgets/screen_body.dart';
-import '../../data/letter_a_content.dart';
+import '../../data/letters.dart';
 import 'step_support.dart';
 
-const _rounds = [
-  (target: 'A', opts: ['A', 'O', 'T'], cue: Cues.identifyUpper),
-  (target: 'a', opts: ['o', 'a', 't'], cue: Cues.identifyLower),
-  (target: 'A', opts: ['M', 'L', 'A'], cue: Cues.identifyUpper),
-];
 
 /// Step 4: identify the letter.
 /// Rules: after 2 errors in a round the answer glows (a hint); after 3 the
 /// round drops to two choices. Errors never cost the child anything.
 class IdentifyStep extends ConsumerStatefulWidget {
+  final LetterLesson lesson;
+  final LessonCues cues;
   final StepDone onDone;
-  const IdentifyStep({super.key, required this.onDone});
+  const IdentifyStep({super.key, required this.lesson, required this.cues, required this.onDone});
 
   @override
   ConsumerState<IdentifyStep> createState() => _IdentifyStepState();
 }
 
 class _IdentifyStepState extends ConsumerState<IdentifyStep> with Later {
+  late final List<IdentifyRound> _rounds = widget.lesson.identifyRounds;
   final _tally = StepTally();
   late final AudioService _audio = ref.read(audioServiceProvider);
   int _round = 0;
@@ -49,7 +47,7 @@ class _IdentifyStepState extends ConsumerState<IdentifyStep> with Later {
     if (o == r.target) {
       _tally.items++;
       setState(() => _ok = true);
-      _audio.say(Cues.good);
+      _audio.say(widget.cues.good);
       later(const Duration(milliseconds: 1100), () {
         if (_round + 1 >= _rounds.length) {
           widget.onDone(_tally.result);
@@ -71,9 +69,9 @@ class _IdentifyStepState extends ConsumerState<IdentifyStep> with Later {
       });
       if (n == 2) {
         _tally.hints++;
-        _audio.say(Cues.identifyHint);
+        _audio.say(widget.cues.identifyHint);
       } else {
-        _audio.say(Cues.tryAgain);
+        _audio.say(widget.cues.tryAgain);
       }
     }
   }
@@ -82,7 +80,7 @@ class _IdentifyStepState extends ConsumerState<IdentifyStep> with Later {
   Widget build(BuildContext context) {
     final r = _rounds[_round];
     return ScreenBody(center: true, children: [
-      fullWidth(PromptBubble(r.cue)),
+      fullWidth(PromptBubble(r.target == widget.lesson.upper ? widget.cues.identifyUpper : widget.cues.identifyLower)),
       Wrap(
         spacing: 14,
         runSpacing: 14,

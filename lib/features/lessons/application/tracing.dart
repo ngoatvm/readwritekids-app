@@ -43,16 +43,39 @@ List<Offset> _arc(double cx, double cy, double r, double fromDeg, double toDeg, 
   ];
 }
 
-const LetterForm upperA = LetterForm('A', [
-  [Offset(50, 12), Offset(15, 88)],
-  [Offset(50, 12), Offset(85, 88)],
-  [Offset(31, 62), Offset(69, 62)],
-]);
+Stroke _line(double x1, double y1, double x2, double y2) => [Offset(x1, y1), Offset(x2, y2)];
 
-final LetterForm lowerA = LetterForm('a', [
-  _arc(45, 55, 26, 45, 405), // anticlockwise circle from top right
-  const [Offset(71, 29), Offset(71, 81)], // stem
-]);
+Stroke _pts(List<double> xy) => [for (var i = 0; i < xy.length; i += 2) Offset(xy[i], xy[i + 1])];
+
+/// Letter shapes, keyed by the letter. Small letters sit on the same baseline as a (y 81-88)
+/// and p drops below it. KEEP IN SYNC with LETTER_FORMS in web/src/lib/tracing.ts (identical
+/// coordinates). Stroke order and starting points are a draft for literacy specialist review.
+final Map<String, LetterForm> letterForms = {
+  'A': LetterForm('A', [_line(50, 12, 15, 88), _line(50, 12, 85, 88), _line(31, 62, 69, 62)]),
+  // Single-storey lowercase a (circle + stem), as taught in SA schools.
+  'a': LetterForm('a', [_arc(45, 55, 26, 45, 405), _line(71, 29, 71, 81)]),
+  // S: round anticlockwise over the top to the middle, then clockwise to the bottom.
+  'S': LetterForm('S', [
+    [..._arc(50, 31, 19, 30, 270), ..._arc(50, 69, 19, 90, -150)],
+  ]),
+  's': LetterForm('s', [
+    [..._arc(50, 47, 11, 30, 270), ..._arc(50, 69, 11, 90, -150)],
+  ]),
+  'T': LetterForm('T', [_line(50, 12, 50, 88), _line(20, 12, 80, 12)]),
+  't': LetterForm('t', [_pts([45, 14, 45, 78, 48, 85, 55, 88, 63, 86]), _line(30, 36, 62, 36)]),
+  'P': LetterForm('P', [
+    _line(28, 12, 28, 88),
+    [const Offset(28, 12), ..._arc(52, 32, 20, 90, -90), const Offset(28, 52)],
+  ]),
+  'p': LetterForm('p', [_line(32, 30, 32, 96), _arc(50, 52, 20, 180, -180)]),
+  'I': LetterForm('I', [_line(50, 12, 50, 88), _line(30, 12, 70, 12), _line(30, 88, 70, 88)]),
+  'i': LetterForm('i', [_line(50, 40, 50, 82), _line(50, 20, 50, 27)]),
+  'N': LetterForm('N', [_line(24, 12, 24, 88), _line(24, 12, 76, 88), _line(76, 88, 76, 12)]),
+  'n': LetterForm('n', [
+    _line(32, 36, 32, 82),
+    _pts([32, 52, 36, 42, 44, 37, 54, 36, 62, 39, 67, 46, 68, 55, 68, 82]),
+  ]),
+};
 
 Path strokePath(List<Offset> pts, [double scale = 1]) {
   final p = Path()..moveTo(pts.first.dx * scale, pts.first.dy * scale);

@@ -8,28 +8,31 @@ import '../../../../core/providers/core_providers.dart';
 import '../../../../shared/widgets/glyph_button.dart';
 import '../../../../shared/widgets/prompt_bubble.dart';
 import '../../../../shared/widgets/screen_body.dart';
-import '../../data/letter_a_content.dart';
+import '../../data/letters.dart';
 import 'step_support.dart';
 
 typedef _Tile = ({int id, String l});
 
-/// Step 7: reinforcement game. Pop every A and a. No timer, no lives.
+/// Step 7: reinforcement game. Pop every capital and small letter. No timer, no lives.
 class PlayStep extends ConsumerStatefulWidget {
+  final LetterLesson lesson;
+  final LessonCues cues;
   final StepDone onDone;
-  const PlayStep({super.key, required this.onDone});
+  const PlayStep({super.key, required this.lesson, required this.cues, required this.onDone});
 
   @override
   ConsumerState<PlayStep> createState() => _PlayStepState();
 }
 
 class _PlayStepState extends ConsumerState<PlayStep> with Later {
-  static const _targets = ['A', 'a', 'A', 'a', 'A'];
-  static const _others = ['O', 'o', 'T', 't', 'M', 's', 'L'];
+  late final String _u = widget.lesson.upper;
+  late final String _s = widget.lesson.lower;
+  late final List<String> _targets = [_u, _s, _u, _s, _u];
 
   final _tally = StepTally();
   late final AudioService _audio = ref.read(audioServiceProvider);
   late final List<_Tile> _tiles = () {
-    final all = [..._targets, ..._others];
+    final all = [..._targets, ...widget.lesson.playOthers];
     return <_Tile>[for (var i = 0; i < all.length; i++) (id: i, l: all[i])]
       ..shuffle();
   }();
@@ -37,7 +40,7 @@ class _PlayStepState extends ConsumerState<PlayStep> with Later {
   int? _shake;
   int? _glow;
 
-  bool _isTarget(String l) => l == 'A' || l == 'a';
+  bool _isTarget(String l) => l == _u || l == _s;
 
   void _tap(_Tile t) {
     if (_popped.contains(t.id)) return;
@@ -48,20 +51,20 @@ class _PlayStepState extends ConsumerState<PlayStep> with Later {
         _glow = null;
       });
       if (_popped.length == _targets.length) {
-        _audio.say(Cues.playDone);
+        _audio.say(widget.cues.playDone);
         later(const Duration(milliseconds: 1300),
             () => widget.onDone(_tally.result));
       } else {
-        _audio.say(Cues.pop);
+        _audio.say(widget.cues.pop);
       }
     } else {
       _tally.errors++;
       setState(() => _shake = t.id);
-      _audio.say(Cues.playWrong);
+      _audio.say(widget.cues.playWrong);
       Timer(const Duration(milliseconds: 400), () {
         if (mounted) setState(() => _shake = null);
       });
-      // After every 3 errors, make one remaining A/a glow.
+      // After every 3 errors, make one remaining target letter glow.
       if (_tally.errors % 3 == 0) {
         _tally.hints++;
         final left =
@@ -75,7 +78,7 @@ class _PlayStepState extends ConsumerState<PlayStep> with Later {
   Widget build(BuildContext context) {
     final reduce = MediaQuery.of(context).disableAnimations;
     return ScreenBody(center: true, children: [
-      fullWidth(const PromptBubble(Cues.playIntro)),
+      fullWidth(PromptBubble(widget.cues.playIntro)),
       Wrap(
         spacing: 12,
         runSpacing: 12,

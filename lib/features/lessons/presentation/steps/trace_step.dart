@@ -12,17 +12,18 @@ import '../../../../shared/widgets/progress_dots.dart';
 import '../../../../shared/widgets/prompt_bubble.dart';
 import '../../../../shared/widgets/screen_body.dart';
 import '../../application/tracing.dart';
-import '../../data/letter_a_content.dart';
+import '../../data/letters.dart';
 import 'step_support.dart';
 
-final _forms = [upperA, lowerA];
 
-/// Step 5: trace uppercase then lowercase A with a finger.
+/// Step 5: trace the capital, then the small letter, with a finger.
 /// Rule: after 2 missed attempts at a stroke, an animated dot shows the path
 /// and the tolerance widens.
 class TraceStep extends ConsumerStatefulWidget {
+  final LetterLesson lesson;
+  final LessonCues cues;
   final StepDone onDone;
-  const TraceStep({super.key, required this.onDone});
+  const TraceStep({super.key, required this.lesson, required this.cues, required this.onDone});
 
   @override
   ConsumerState<TraceStep> createState() => _TraceStepState();
@@ -30,6 +31,7 @@ class TraceStep extends ConsumerStatefulWidget {
 
 class _TraceStepState extends ConsumerState<TraceStep>
     with Later, SingleTickerProviderStateMixin {
+  late final List<LetterForm> _forms = [letterForms[widget.lesson.upper]!, letterForms[widget.lesson.lower]!];
   final _tally = StepTally();
   late final AudioService _audio = ref.read(audioServiceProvider);
   late final AnimationController _demo = AnimationController(
@@ -77,7 +79,7 @@ class _TraceStepState extends ConsumerState<TraceStep>
         setState(() => _strokeIdx++);
         return;
       }
-      _audio.say(Cues.traceDone);
+      _audio.say(widget.cues.traceDone);
       setState(() => _strokeIdx = _form.strokes.length);
       if (_formIdx + 1 < _forms.length) {
         later(const Duration(milliseconds: 900), () {
@@ -97,7 +99,7 @@ class _TraceStepState extends ConsumerState<TraceStep>
       setState(() => _fails = n);
       if (n == 2) {
         _tally.hints++;
-        _audio.say(Cues.traceHelp);
+        _audio.say(widget.cues.traceHelp);
       }
     }
   }
@@ -109,9 +111,9 @@ class _TraceStepState extends ConsumerState<TraceStep>
     final size = math.min(width - 36, 380.0);
     return ScreenBody(center: true, children: [
       fullWidth(PromptBubble(
-          _formIdx == 0 ? Cues.traceUpper : Cues.traceLower)),
+          _formIdx == 0 ? widget.cues.traceUpper : widget.cues.traceLower)),
       Semantics(
-        label: 'Tracing area for ${_form.id == 'A' ? 'capital A' : 'small a'}',
+        label: 'Tracing area for ${_formIdx == 0 ? 'capital ${widget.lesson.upper}' : 'small ${widget.lesson.lower}'}',
         // Raw pointer events: no touch-slop delay, and the eager recognizer
         // stops the surrounding list from scrolling while a child draws.
         child: RawGestureDetector(

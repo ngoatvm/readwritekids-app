@@ -1,7 +1,6 @@
-import 'dart:io';
+import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -81,9 +80,9 @@ class ParentDashboardScreen extends ConsumerWidget {
           Text(rec.title, style: t.titleLarge),
           const SizedBox(height: 4),
           Text(rec.reason, style: t.bodyMedium),
-          if (rec.canStartLesson) ...[
+          if (rec.lessonId != null) ...[
             const SizedBox(height: 12),
-            BigButton('Start lesson', onPressed: () => context.push('/lesson')),
+            BigButton('Start lesson', onPressed: () => context.push('/lesson/${rec.lessonId}')),
           ],
         ]),
       ),
@@ -118,7 +117,7 @@ class ParentDashboardScreen extends ConsumerWidget {
                   ListTile(
                     contentPadding: EdgeInsets.zero,
                     dense: true,
-                    title: Text(lessonName(a.lessonId)),
+                    title: Text(lessonNameForId(a.lessonId)),
                     subtitle: Text(friendlyDate(a.finishedAt)),
                     trailing: Text(
                       a.outcome == Outcome.secure ? 'Doing well' : 'More practice helps',
@@ -345,11 +344,12 @@ class _DataCard extends ConsumerWidget {
           if (!signedIn) return _toast(context, needSignIn);
           await _run(context, () async {
             final json = await ref.read(authControllerProvider.notifier).exportAccount();
-            final dir = await getTemporaryDirectory();
-            final file = File('${dir.path}/readwrite-kids-data.json');
-            await file.writeAsString(json);
+            // From memory, so it works on phones and in the browser (which has no temp folder).
             await SharePlus.instance.share(ShareParams(
-              files: [XFile(file.path, mimeType: 'application/json')],
+              files: [
+                XFile.fromData(utf8.encode(json), name: 'readwrite-kids-data.json', mimeType: 'application/json'),
+              ],
+              fileNameOverrides: ['readwrite-kids-data.json'],
               subject: 'ReadWrite Kids data',
             ));
           });

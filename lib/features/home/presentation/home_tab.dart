@@ -4,14 +4,16 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../shared/widgets/screen_body.dart';
 import '../../learner/data/learner_models.dart';
-import '../../lessons/application/adaptive.dart';
+import '../../lessons/application/lesson_progress.dart';
 import '../../lessons/data/lesson_models.dart';
-import '../../lessons/data/letter_a_content.dart';
+import '../../lessons/data/lessons.dart';
+import '../../lessons/data/letters.dart';
+import '../../lessons/data/reading.dart';
 import '../../../shared/widgets/avatar_badge.dart';
 
 class HomeTab extends StatelessWidget {
   final LearnerState learner;
-  final VoidCallback onStartLesson;
+  final void Function(String lessonId) onStartLesson;
   final VoidCallback onOpenJourney;
 
   const HomeTab({
@@ -25,14 +27,21 @@ class HomeTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     final child = learner.child!;
-    final done = learner.letterADone;
-    final due = done && isReviewDue(learner.skills);
-    final outcome = learner.letterAOutcome;
-    final title = !done
-        ? 'Start Letter A'
-        : due
-            ? 'Practise Letter A'
-            : 'Visit Letter A again';
+    final progress = lessonProgress(skillViews(learner.skills));
+    final next = nextLesson(progress);
+    final title = nextLessonTitle(next);
+    final shown = progress.firstWhere((p) => p.lesson.id == next.lesson.id);
+    // Under the card: how the suggested lesson went last time. Nothing for a new lesson.
+    final outcome = shown.developingSkills.isNotEmpty ? Outcome.developing : Outcome.secure;
+    final suggested = next.lesson;
+    final note = next.kind == NextKind.start
+        ? null
+        : suggested is LetterLesson
+            ? wellDoneText(suggested, outcome)
+            : readingWellDone(outcome);
+    final reading = progress.where((p) => p.lesson is ReadingLesson).toList();
+    final nextReading =
+        reading.any((p) => p.status != LessonStatus.locked) ? nextLesson(reading) : null;
 
     return ScreenBody(children: [
       Row(children: [
@@ -44,7 +53,7 @@ class HomeTab extends StatelessWidget {
         button: true,
         label: '$title. About 5 minutes.',
         child: InkWell(
-          onTap: onStartLesson,
+          onTap: () => onStartLesson(next.lesson.id),
           borderRadius: BorderRadius.circular(AppTheme.radius),
           child: Container(
             constraints: const BoxConstraints(minHeight: 110),
@@ -64,8 +73,8 @@ class HomeTab extends StatelessWidget {
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(20),
                   ),
-                  child: const Text('Aa',
-                      style: TextStyle(
+                  child: Text(lessonBadge(next.lesson),
+                      style: const TextStyle(
                           fontSize: 44,
                           fontWeight: FontWeight.w700,
                           color: AppColors.blue)),
@@ -92,9 +101,7 @@ class HomeTab extends StatelessWidget {
           ),
         ),
       ),
-      if (done && outcome != null)
-        Text(outcome == Outcome.secure ? wellDoneSecure : wellDoneDeveloping,
-            style: t.bodySmall),
+      if (note != null) Text(note, style: t.bodySmall),
       GridView.count(
         crossAxisCount: 2,
         shrinkWrap: true,
@@ -104,7 +111,8 @@ class HomeTab extends StatelessWidget {
         childAspectRatio: 1.25,
         children: [
           _Tile('🧩', 'Learn', onOpenJourney, color: AppColors.teal),
-          const _Tile('📖', 'Read', null),
+          _Tile('📖', 'Read', nextReading == null ? null : () => onStartLesson(nextReading.lesson.id),
+              color: nextReading == null ? null : AppColors.teal, note: 'Learn the letters first'),
           const _Tile('✏️', 'Write', null),
           const _Tile('🎈', 'Play', null),
         ],
@@ -119,7 +127,10 @@ class _Tile extends StatelessWidget {
   final VoidCallback? onTap;
   final Color? color;
 
-  const _Tile(this.emoji, this.label, this.onTap, {this.color});
+  /// Shown under a locked tile.
+  final String note;
+
+  const _Tile(this.emoji, this.label, this.onTap, {this.color, this.note = 'Soon'});
 
   @override
   Widget build(BuildContext context) {
@@ -128,7 +139,7 @@ class _Tile extends StatelessWidget {
     return Semantics(
       button: true,
       enabled: !locked,
-      label: locked ? '$label. Coming soon.' : label,
+      label: locked ? '$label. $note.' : label,
       child: Opacity(
         opacity: locked ? 0.6 : 1,
         child: Material(
@@ -147,8 +158,8 @@ class _Tile extends StatelessWidget {
                       style: TextStyle(
                           fontSize: 21, fontWeight: FontWeight.w700, color: fg)),
                   if (locked)
-                    const Text('Soon',
-                        style: TextStyle(
+                    Text(note,
+                        style: const TextStyle(
                             fontSize: 13, color: AppColors.textSecondary)),
                 ],
               ),

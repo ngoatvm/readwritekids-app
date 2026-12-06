@@ -1,4 +1,5 @@
 import '../data/lesson_models.dart';
+import '../data/lessons.dart';
 
 /// Transparent, rule-based adaptation. No black-box scoring, no diagnosis.
 ///  - A skill is "secure" for a session when accuracy >= 80% and hints <= 2.
@@ -7,14 +8,6 @@ import '../data/lesson_models.dart';
 const List<int> reviewIntervalDays = [1, 3, 7, 21];
 const double minAccuracy = 0.8;
 const int maxHints = 2;
-
-/// Which lesson steps give evidence for which skill. Listening-only steps give none.
-const Map<String, List<String>> stepSkills = {
-  'identify': ['letter-recognition-A'],
-  'play': ['letter-recognition-A'],
-  'word': ['letter-sound-a'],
-  'trace': ['letter-formation-A'],
-};
 
 double accuracy(List<StepResult> steps) {
   final items = steps.fold<int>(0, (n, s) => n + s.items);
@@ -28,18 +21,20 @@ Outcome evaluateSkill(List<StepResult> steps) {
   return accuracy(steps) >= minAccuracy && hints <= maxHints ? Outcome.secure : Outcome.developing;
 }
 
-Map<String, Outcome> skillOutcomes(List<StepResult> steps) {
+/// Per-skill outcome of one attempt. Which step counts for which skill comes from the lesson.
+Map<String, Outcome> skillOutcomes(String lessonId, List<StepResult> steps) {
+  final evidence = stepEvidence(lessonId);
   final bySkill = <String, List<StepResult>>{};
   for (final s in steps) {
-    for (final k in stepSkills[s.stepId] ?? const <String>[]) {
+    for (final k in evidence[s.stepId] ?? const <String>[]) {
       bySkill.putIfAbsent(k, () => []).add(s);
     }
   }
   return {for (final e in bySkill.entries) e.key: evaluateSkill(e.value)};
 }
 
-Outcome lessonOutcome(List<StepResult> steps) {
-  final o = skillOutcomes(steps).values;
+Outcome lessonOutcome(String lessonId, List<StepResult> steps) {
+  final o = skillOutcomes(lessonId, steps).values;
   return o.isNotEmpty && o.every((x) => x == Outcome.secure) ? Outcome.secure : Outcome.developing;
 }
 
@@ -63,13 +58,8 @@ SkillState updateSkill(SkillState? prev, String skillId, Outcome outcome, DateTi
 Map<String, SkillState> applyAttempt(Map<String, SkillState> skills, LessonAttempt attempt, [DateTime? now]) {
   final t = now ?? DateTime.now();
   final next = Map<String, SkillState>.from(skills);
-  skillOutcomes(attempt.steps).forEach((id, o) {
+  skillOutcomes(attempt.lessonId, attempt.steps).forEach((id, o) {
     next[id] = updateSkill(skills[id], id, o, t);
   });
   return next;
-}
-
-bool isReviewDue(Map<String, SkillState> skills, [DateTime? now]) {
-  final t = now ?? DateTime.now();
-  return skills.values.any((s) => !s.nextReview.isAfter(t));
 }

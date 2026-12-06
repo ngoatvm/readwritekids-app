@@ -15,6 +15,9 @@ class GlyphButton extends StatelessWidget {
   final bool correct;
   final double size;
 
+  /// Defaults to [size] (a square). Written words use a wider, shorter card.
+  final double? height;
+
   const GlyphButton({
     super.key,
     required this.label,
@@ -23,6 +26,7 @@ class GlyphButton extends StatelessWidget {
     this.glow = false,
     this.correct = false,
     this.size = 104,
+    this.height,
   });
 
   @override
@@ -37,7 +41,7 @@ class GlyphButton extends StatelessWidget {
             active: glow,
             child: Container(
               width: size,
-              height: size,
+              height: height ?? size,
               alignment: Alignment.center,
               decoration: BoxDecoration(
                 color: correct ? AppColors.greenLight : Colors.white,

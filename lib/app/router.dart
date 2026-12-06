@@ -8,6 +8,7 @@ import '../features/auth/presentation/login_screen.dart';
 import '../features/auth/presentation/register_screen.dart';
 import '../features/home/presentation/home_shell.dart';
 import '../features/learner/application/learner_controller.dart';
+import '../features/lessons/application/lesson_progress.dart';
 import '../features/lessons/presentation/lesson_player_screen.dart';
 import '../features/onboarding/application/onboarding_providers.dart';
 import '../features/onboarding/presentation/child_setup_screen.dart';
@@ -55,8 +56,31 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/child-setup', builder: (_, __) => const ChildSetupScreen()),
       GoRoute(path: '/placement', builder: (_, __) => const PlacementScreen()),
       GoRoute(path: '/', builder: (_, __) => const HomeShell()),
-      GoRoute(path: '/lesson', builder: (_, __) => const LessonPlayerScreen()),
+      GoRoute(
+        path: '/lesson/:lessonId',
+        builder: (_, state) => _LessonRoute(lessonId: state.pathParameters['lessonId']),
+      ),
       GoRoute(path: '/grown-ups', builder: (_, __) => const ParentDashboardScreen()),
     ],
   );
 });
+
+/// `/lesson/:lessonId`. Unknown or still-locked lessons go back Home.
+class _LessonRoute extends ConsumerWidget {
+  final String? lessonId;
+  const _LessonRoute({required this.lessonId});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    // Read once: watching would rebuild the lesson from step one when a result is saved.
+    final skills = ref.read(learnerControllerProvider).skills;
+    final entry = lessonProgress(skillViews(skills)).where((p) => p.lesson.id == lessonId).firstOrNull;
+    if (entry == null || entry.status == LessonStatus.locked) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (context.mounted) context.go('/');
+      });
+      return const Scaffold(body: SizedBox.shrink());
+    }
+    return LessonPlayerScreen(key: ValueKey(entry.lesson.id), lesson: entry.lesson);
+  }
+}

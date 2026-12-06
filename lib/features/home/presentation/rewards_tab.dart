@@ -3,15 +3,23 @@ import 'package:flutter/material.dart';
 import '../../../shared/widgets/app_card.dart';
 import '../../../shared/widgets/screen_body.dart';
 import '../../learner/data/learner_models.dart';
+import '../../lessons/application/lesson_progress.dart';
+import '../../lessons/data/letters.dart';
+import '../../lessons/data/reading.dart';
 
-/// Stickers for effort and finishing. Nothing is ever taken away.
+/// Stickers for effort and finishing: one per letter practised, a tracing star, and a reading
+/// star.
+/// Nothing is ever taken away.
 class RewardsTab extends StatelessWidget {
   final LearnerState learner;
   const RewardsTab({super.key, required this.learner});
 
   @override
   Widget build(BuildContext context) {
-    final done = learner.letterADone;
+    final progress = lessonProgress(skillViews(learner.skills));
+    final letters = progress.where((p) => p.lesson is LetterLesson).toList();
+    final anyLetter = letters.any((p) => p.started);
+    final anyReading = progress.any((p) => p.lesson is ReadingLesson && p.started);
     return ScreenBody(children: [
       Text('My stickers', style: Theme.of(context).textTheme.headlineMedium),
       GridView.count(
@@ -22,8 +30,10 @@ class RewardsTab extends StatelessWidget {
         crossAxisSpacing: 14,
         childAspectRatio: 1.05,
         children: [
-          _Sticker(icon: '🌟', label: 'Letter A explorer', got: done),
-          _Sticker(icon: '✏️', label: 'Tracing star', got: done),
+          for (final p in letters)
+            _Sticker(icon: '🌟', label: 'Letter ${(p.lesson as LetterLesson).upper} explorer', got: p.started),
+          _Sticker(icon: '✏️', label: 'Tracing star', got: anyLetter),
+          _Sticker(icon: '📖', label: 'Word reader', got: anyReading),
         ],
       ),
       Text('Stickers are for effort and finishing. Nothing is ever taken away.',

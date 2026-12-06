@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart';
 ///   flutter run --dart-define=API_BASE_URL=https://api.example.co.za
 ///
 /// Without it, debug builds use the local backend: Android emulators reach the host
-/// machine at 10.0.2.2, the iOS simulator at localhost.
+/// machine at 10.0.2.2, the iOS simulator and Chrome (flutter run -d chrome) at localhost.
 class AppConfig {
   const AppConfig._();
 
@@ -15,7 +15,7 @@ class AppConfig {
   /// Base URL of the backend. No trailing slash; paths already include `/api`.
   static String get apiBaseUrl {
     if (_apiBaseUrlOverride.isNotEmpty) return _apiBaseUrlOverride;
-    return defaultTargetPlatform == TargetPlatform.iOS
+    return kIsWeb || defaultTargetPlatform == TargetPlatform.iOS
         ? 'http://localhost:8080'
         : 'http://10.0.2.2:8080';
   }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/audio/audio_service.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../shared/utils/ids.dart';
 import '../../../shared/widgets/big_button.dart';
@@ -10,7 +11,13 @@ import '../../../shared/widgets/screen_body.dart';
 import '../../learner/application/learner_controller.dart';
 import '../application/adaptive.dart';
 import '../data/lesson_models.dart';
-import '../data/letter_a_content.dart';
+import '../data/lessons.dart';
+import '../data/letters.dart';
+import '../data/reading.dart';
+import 'steps/reading/blend_step.dart';
+import 'steps/reading/find_step.dart';
+import 'steps/reading/model_step.dart';
+import 'steps/reading/reading_welcome_step.dart';
 import 'steps/hear_step.dart';
 import 'steps/identify_step.dart';
 import 'steps/meet_step.dart';
@@ -22,25 +29,51 @@ import 'steps/word_step.dart';
 
 typedef _StepBuilder = Widget Function(StepDone onDone);
 
-/// Lesson player: runs the Letter A steps in order, then saves the result
+/// Lesson player: runs a lesson's steps in order, then saves the result
 /// through the learner controller.
 class LessonPlayerScreen extends ConsumerStatefulWidget {
-  const LessonPlayerScreen({super.key});
+  final Lesson lesson;
+  const LessonPlayerScreen({super.key, required this.lesson});
 
   @override
   ConsumerState<LessonPlayerScreen> createState() => _LessonPlayerScreenState();
 }
 
 class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
-  static final List<(String, _StepBuilder)> _steps = [
-    ('welcome', (d) => WelcomeStep(onDone: d)),
-    ('meet', (d) => MeetStep(onDone: d)),
-    ('hear', (d) => HearStep(onDone: d)),
-    ('identify', (d) => IdentifyStep(onDone: d)),
-    ('trace', (d) => TraceStep(onDone: d)),
-    ('word', (d) => WordStep(onDone: d)),
-    ('play', (d) => PlayStep(onDone: d)),
-  ];
+  late final List<(String, _StepBuilder)> _steps = _stepsFor(widget.lesson);
+  late final Cue _celebrate = widget.lesson is LetterLesson
+      ? LessonCues.of(widget.lesson as LetterLesson).celebrate
+      : const ReadingCues().celebrate;
+
+  /// The steps of a lesson, with their content bound in.
+  static List<(String, _StepBuilder)> _stepsFor(Lesson lesson) {
+    if (lesson is LetterLesson) {
+      final c = LessonCues.of(lesson);
+      return [
+        ('welcome', (d) => WelcomeStep(lesson: lesson, cues: c, onDone: d)),
+        ('meet', (d) => MeetStep(lesson: lesson, cues: c, onDone: d)),
+        ('hear', (d) => HearStep(lesson: lesson, cues: c, onDone: d)),
+        ('identify', (d) => IdentifyStep(lesson: lesson, cues: c, onDone: d)),
+        ('trace', (d) => TraceStep(lesson: lesson, cues: c, onDone: d)),
+        ('word', (d) => WordStep(lesson: lesson, cues: c, onDone: d)),
+        ('play', (d) => PlayStep(lesson: lesson, cues: c, onDone: d)),
+      ];
+    }
+    final r = lesson as ReadingLesson;
+    const c = ReadingCues();
+    return [
+      for (final id in r.steps)
+        (
+          id,
+          switch (id) {
+            'welcome' => (d) => ReadingWelcomeStep(lesson: r, cues: c, onDone: d),
+            'model' => (d) => ModelStep(lesson: r, cues: c, onDone: d),
+            'blend' => (d) => BlendStep(lesson: r, cues: c, onDone: d),
+            _ => (d) => FindStep(lesson: r, cues: c, onDone: d),
+          },
+        ),
+    ];
+  }
 
   final DateTime _startedAt = DateTime.now().toUtc();
   final List<StepResult> _results = [];
@@ -85,12 +118,12 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     await ref.read(learnerControllerProvider.notifier).recordAttempt(
           LessonAttempt(
             id: newId(),
-            lessonId: letterAId,
+            lessonId: widget.lesson.id,
             childId: child.id,
             startedAt: _startedAt,
             finishedAt: DateTime.now().toUtc(),
             steps: List.of(_results),
-            outcome: lessonOutcome(_results),
+            outcome: lessonOutcome(widget.lesson.id, _results),
           ),
         );
     if (mounted) context.pop();
@@ -140,7 +173,12 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
             ),
             Expanded(
               child: _finished
-                  ? _Celebrate(outcome: lessonOutcome(_results), onSave: _save)
+                  ? _Celebrate(
+                      lesson: widget.lesson,
+                      celebrate: _celebrate,
+                      outcome: lessonOutcome(widget.lesson.id, _results),
+                      onSave: _save,
+                    )
                   : KeyedSubtree(
                       key: ValueKey(_idx),
                       child: _steps[_idx].$2(_complete),
@@ -154,21 +192,23 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
 }
 
 class _Celebrate extends StatelessWidget {
+  final Lesson lesson;
+  final Cue celebrate;
   final Outcome outcome;
   final VoidCallback onSave;
-  const _Celebrate({required this.outcome, required this.onSave});
+  const _Celebrate({required this.lesson, required this.celebrate, required this.outcome, required this.onSave});
 
   @override
   Widget build(BuildContext context) {
     return ScreenBody(center: true, children: [
-      fullWidth(const PromptBubble(Cues.celebrate)),
+      fullWidth(PromptBubble(celebrate)),
       Semantics(
         label: 'Three stars for finishing the lesson',
         child: const ExcludeSemantics(
             child: Text('⭐⭐⭐', style: TextStyle(fontSize: 56))),
       ),
       Text(
-        outcome == Outcome.secure ? wellDoneSecure : wellDoneDeveloping,
+        lesson is LetterLesson ? wellDoneText(lesson as LetterLesson, outcome) : readingWellDone(outcome),
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.bodyLarge,
       ),

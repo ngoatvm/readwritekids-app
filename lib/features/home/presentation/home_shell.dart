@@ -19,7 +19,7 @@ class HomeShell extends ConsumerStatefulWidget {
 class _HomeShellState extends ConsumerState<HomeShell> {
   int _index = 0;
 
-  void _startLesson() => context.push('/lesson');
+  void _startLesson(String lessonId) => context.push('/lesson/$lessonId');
 
   @override
   Widget build(BuildContext context) {
