@@ -82,7 +82,30 @@ final List<LetterLesson> letterLessons = [
   LetterLesson('N', 'nnn', ('nose', '👃'), [('fish', '🐟'), ('hat', '🎩')],
       [('N', ['N', 'O', 'S']), ('n', ['a', 'n', 's']), ('N', ['T', 'P', 'N'])],
       ['O', 'o', 'S', 's', 'P', 'a', 'T']),
+  // Letter set 2
+  LetterLesson('M', 'mmm', ('moon', '🌙'), [('sun', '☀️'), ('pig', '🐷')],
+      [('M', ['M', 'S', 'O']), ('m', ['s', 'm', 'o']), ('M', ['T', 'P', 'M'])],
+      ['O', 'o', 'S', 's', 'T', 'a', 'P']),
+  LetterLesson('D', 'd', ('dog', '🐶'), [('cat', '🐱'), ('sun', '☀️')],
+      [('D', ['D', 'O', 'S']), ('d', ['a', 'd', 's']), ('D', ['T', 'P', 'D'])],
+      ['O', 'o', 'S', 's', 'T', 'a', 'M']),
+  LetterLesson('G', 'g', ('goat', '🐐'), [('fish', '🐟'), ('moon', '🌙')],
+      [('G', ['G', 'T', 'M']), ('g', ['a', 'g', 's']), ('G', ['P', 'S', 'G'])],
+      ['O', 'o', 'S', 's', 'T', 'a', 'M']),
+  LetterLesson('O', 'o', ('octopus', '🐙'), [('cat', '🐱'), ('sun', '☀️')],
+      [('O', ['O', 'S', 'T']), ('o', ['a', 'o', 's']), ('O', ['M', 'P', 'O'])],
+      ['S', 's', 'T', 't', 'M', 'a', 'P']),
+  LetterLesson('C', 'k', ('cat', '🐱'), [('dog', '🐶'), ('sun', '☀️')],
+      [('C', ['C', 'T', 'M']), ('c', ['t', 'c', 'm']), ('C', ['P', 'S', 'C'])],
+      ['T', 't', 'S', 's', 'M', 'a', 'P']),
+  LetterLesson('K', 'k', ('kite', '🪁'), [('fish', '🐟'), ('moon', '🌙')],
+      [('K', ['K', 'T', 'M']), ('k', ['a', 'k', 's']), ('K', ['P', 'S', 'K'])],
+      ['T', 't', 'S', 's', 'M', 'a', 'P']),
 ];
+
+/// Letter set 1 (a s t p i n) and set 2 (m d g o c k), for the teaching order in lessons.dart.
+final List<LetterLesson> letterSet1 = letterLessons.sublist(0, 6);
+final List<LetterLesson> letterSet2 = letterLessons.sublist(6);
 
 String _cap(String w) => w.isEmpty ? w : w[0].toUpperCase() + w.substring(1);
 

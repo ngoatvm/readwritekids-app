@@ -1,0 +1,3898 @@
+{
+ "cues": {
+  "find-an": [
+   "Find the word \"an\".",
+   "Find the word. an."
+  ],
+  "find-as": [
+   "Find the word \"as\".",
+   "Find the word. as."
+  ],
+  "find-at": [
+   "Find the word \"at\".",
+   "Find the word. at."
+  ],
+  "find-cap": [
+   "Find the word \"cap\".",
+   "Find the word. cap."
+  ],
+  "find-cat": [
+   "Find the word \"cat\".",
+   "Find the word. cat."
+  ],
+  "find-did": [
+   "Find the word \"did\".",
+   "Find the word. did."
+  ],
+  "find-dig": [
+   "Find the word \"dig\".",
+   "Find the word. dig."
+  ],
+  "find-dim": [
+   "Find the word \"dim\".",
+   "Find the word. dim."
+  ],
+  "find-dog": [
+   "Find the word \"dog\".",
+   "Find the word. dog."
+  ],
+  "find-got": [
+   "Find the word \"got\".",
+   "Find the word. got."
+  ],
+  "find-in": [
+   "Find the word \"in\".",
+   "Find the word. in."
+  ],
+  "find-is": [
+   "Find the word \"is\".",
+   "Find the word. is."
+  ],
+  "find-it": [
+   "Find the word \"it\".",
+   "Find the word. it."
+  ],
+  "find-kid": [
+   "Find the word \"kid\".",
+   "Find the word. kid."
+  ],
+  "find-kit": [
+   "Find the word \"kit\".",
+   "Find the word. kit."
+  ],
+  "find-map": [
+   "Find the word \"map\".",
+   "Find the word. map."
+  ],
+  "find-mat": [
+   "Find the word \"mat\".",
+   "Find the word. mat."
+  ],
+  "find-mop": [
+   "Find the word \"mop\".",
+   "Find the word. mop."
+  ],
+  "find-nap": [
+   "Find the word \"nap\".",
+   "Find the word. nap."
+  ],
+  "find-nip": [
+   "Find the word \"nip\".",
+   "Find the word. nip."
+  ],
+  "find-not": [
+   "Find the word \"not\".",
+   "Find the word. not."
+  ],
+  "find-pan": [
+   "Find the word \"pan\".",
+   "Find the word. pan."
+  ],
+  "find-pat": [
+   "Find the word \"pat\".",
+   "Find the word. pat."
+  ],
+  "find-pig": [
+   "Find the word \"pig\".",
+   "Find the word. pig."
+  ],
+  "find-pin": [
+   "Find the word \"pin\".",
+   "Find the word. pin."
+  ],
+  "find-pit": [
+   "Find the word \"pit\".",
+   "Find the word. pit."
+  ],
+  "find-pot": [
+   "Find the word \"pot\".",
+   "Find the word. pot."
+  ],
+  "find-sat": [
+   "Find the word \"sat\".",
+   "Find the word. sat."
+  ],
+  "find-sit": [
+   "Find the word \"sit\".",
+   "Find the word. sit."
+  ],
+  "find-tan": [
+   "Find the word \"tan\".",
+   "Find the word. tan."
+  ],
+  "find-tap": [
+   "Find the word \"tap\".",
+   "Find the word. tap."
+  ],
+  "find-tin": [
+   "Find the word \"tin\".",
+   "Find the word. tin."
+  ],
+  "find-top": [
+   "Find the word \"top\".",
+   "Find the word. top."
+  ],
+  "good": [
+   "Yes! Well done!",
+   null
+  ],
+  "letter-a.celebrate": [
+   "You learned the letter A! Well done!",
+   null
+  ],
+  "letter-a.hearIntro": [
+   "The letter a makes the sound \"a\", like at the start of apple. Tap to listen.",
+   null
+  ],
+  "letter-a.hearSay": [
+   "Now you say it: \"a\"! Tap when you have said it.",
+   null
+  ],
+  "letter-a.identifyLower": [
+   "Can you find small a?",
+   null
+  ],
+  "letter-a.identifyUpper": [
+   "Can you find capital A?",
+   null
+  ],
+  "letter-a.lower": [
+   "This is small a.",
+   null
+  ],
+  "letter-a.meetDone": [
+   "Great! Capital A and small a are the same letter.",
+   null
+  ],
+  "letter-a.playIntro": [
+   "Pop every A and a you can find! There is no hurry.",
+   null
+  ],
+  "letter-a.playWrong": [
+   "That's a different letter. Keep looking for A or a.",
+   null
+  ],
+  "letter-a.sound": [
+   "a, a, apple",
+   "a. a. apple."
+  ],
+  "letter-a.traceLower": [
+   "Now trace small a. Start at the big dot.",
+   null
+  ],
+  "letter-a.traceUpper": [
+   "Trace capital A. Start at the big dot.",
+   null
+  ],
+  "letter-a.upper": [
+   "This is capital A.",
+   null
+  ],
+  "letter-a.wordAsk": [
+   "Which picture starts with the sound \"a\"?",
+   "Which picture starts with a, a, apple?"
+  ],
+  "letter-a.wordIntro": [
+   "Apple starts with the sound \"a\". Apple!",
+   "Apple. Apple starts with a."
+  ],
+  "letter-a.wordWrong": [
+   "That's a different sound. Listen: a, a, apple.",
+   "a. a. apple."
+  ],
+  "letter-c.celebrate": [
+   "You learned the letter C! Well done!",
+   null
+  ],
+  "letter-c.hearIntro": [
+   "The letter c makes the sound \"c\", like at the start of cat. Tap to listen.",
+   null
+  ],
+  "letter-c.hearSay": [
+   "Now you say it: \"c\"! Tap when you have said it.",
+   null
+  ],
+  "letter-c.identifyLower": [
+   "Can you find small c?",
+   null
+  ],
+  "letter-c.identifyUpper": [
+   "Can you find capital C?",
+   null
+  ],
+  "letter-c.lower": [
+   "This is small c.",
+   null
+  ],
+  "letter-c.meetDone": [
+   "Great! Capital C and small c are the same letter.",
+   null
+  ],
+  "letter-c.playIntro": [
+   "Pop every C and c you can find! There is no hurry.",
+   null
+  ],
+  "letter-c.playWrong": [
+   "That's a different letter. Keep looking for C or c.",
+   null
+  ],
+  "letter-c.sound": [
+   "c, c, cat",
+   "k. k. cat."
+  ],
+  "letter-c.traceLower": [
+   "Now trace small c. Start at the big dot.",
+   null
+  ],
+  "letter-c.traceUpper": [
+   "Trace capital C. Start at the big dot.",
+   null
+  ],
+  "letter-c.upper": [
+   "This is capital C.",
+   null
+  ],
+  "letter-c.wordAsk": [
+   "Which picture starts with the sound \"c\"?",
+   "Which picture starts with k, k, cat?"
+  ],
+  "letter-c.wordIntro": [
+   "Cat starts with the sound \"c\". Cat!",
+   "Cat. Cat starts with k."
+  ],
+  "letter-c.wordWrong": [
+   "That's a different sound. Listen: c, c, cat.",
+   "k. k. cat."
+  ],
+  "letter-d.celebrate": [
+   "You learned the letter D! Well done!",
+   null
+  ],
+  "letter-d.hearIntro": [
+   "The letter d makes the sound \"d\", like at the start of dog. Tap to listen.",
+   null
+  ],
+  "letter-d.hearSay": [
+   "Now you say it: \"d\"! Tap when you have said it.",
+   null
+  ],
+  "letter-d.identifyLower": [
+   "Can you find small d?",
+   null
+  ],
+  "letter-d.identifyUpper": [
+   "Can you find capital D?",
+   null
+  ],
+  "letter-d.lower": [
+   "This is small d.",
+   null
+  ],
+  "letter-d.meetDone": [
+   "Great! Capital D and small d are the same letter.",
+   null
+  ],
+  "letter-d.playIntro": [
+   "Pop every D and d you can find! There is no hurry.",
+   null
+  ],
+  "letter-d.playWrong": [
+   "That's a different letter. Keep looking for D or d.",
+   null
+  ],
+  "letter-d.sound": [
+   "d, d, dog",
+   "d. d. dog."
+  ],
+  "letter-d.traceLower": [
+   "Now trace small d. Start at the big dot.",
+   null
+  ],
+  "letter-d.traceUpper": [
+   "Trace capital D. Start at the big dot.",
+   null
+  ],
+  "letter-d.upper": [
+   "This is capital D.",
+   null
+  ],
+  "letter-d.wordAsk": [
+   "Which picture starts with the sound \"d\"?",
+   "Which picture starts with d, d, dog?"
+  ],
+  "letter-d.wordIntro": [
+   "Dog starts with the sound \"d\". Dog!",
+   "Dog. Dog starts with d."
+  ],
+  "letter-d.wordWrong": [
+   "That's a different sound. Listen: d, d, dog.",
+   "d. d. dog."
+  ],
+  "letter-g.celebrate": [
+   "You learned the letter G! Well done!",
+   null
+  ],
+  "letter-g.hearIntro": [
+   "The letter g makes the sound \"g\", like at the start of goat. Tap to listen.",
+   null
+  ],
+  "letter-g.hearSay": [
+   "Now you say it: \"g\"! Tap when you have said it.",
+   null
+  ],
+  "letter-g.identifyLower": [
+   "Can you find small g?",
+   null
+  ],
+  "letter-g.identifyUpper": [
+   "Can you find capital G?",
+   null
+  ],
+  "letter-g.lower": [
+   "This is small g.",
+   null
+  ],
+  "letter-g.meetDone": [
+   "Great! Capital G and small g are the same letter.",
+   null
+  ],
+  "letter-g.playIntro": [
+   "Pop every G and g you can find! There is no hurry.",
+   null
+  ],
+  "letter-g.playWrong": [
+   "That's a different letter. Keep looking for G or g.",
+   null
+  ],
+  "letter-g.sound": [
+   "g, g, goat",
+   "g. g. goat."
+  ],
+  "letter-g.traceLower": [
+   "Now trace small g. Start at the big dot.",
+   null
+  ],
+  "letter-g.traceUpper": [
+   "Trace capital G. Start at the big dot.",
+   null
+  ],
+  "letter-g.upper": [
+   "This is capital G.",
+   null
+  ],
+  "letter-g.wordAsk": [
+   "Which picture starts with the sound \"g\"?",
+   "Which picture starts with g, g, goat?"
+  ],
+  "letter-g.wordIntro": [
+   "Goat starts with the sound \"g\". Goat!",
+   "Goat. Goat starts with g."
+  ],
+  "letter-g.wordWrong": [
+   "That's a different sound. Listen: g, g, goat.",
+   "g. g. goat."
+  ],
+  "letter-i.celebrate": [
+   "You learned the letter I! Well done!",
+   null
+  ],
+  "letter-i.hearIntro": [
+   "The letter i makes the sound \"i\", like at the start of insect. Tap to listen.",
+   null
+  ],
+  "letter-i.hearSay": [
+   "Now you say it: \"i\"! Tap when you have said it.",
+   null
+  ],
+  "letter-i.identifyLower": [
+   "Can you find small i?",
+   null
+  ],
+  "letter-i.identifyUpper": [
+   "Can you find capital I?",
+   null
+  ],
+  "letter-i.lower": [
+   "This is small i.",
+   null
+  ],
+  "letter-i.meetDone": [
+   "Great! Capital I and small i are the same letter.",
+   null
+  ],
+  "letter-i.playIntro": [
+   "Pop every I and i you can find! There is no hurry.",
+   null
+  ],
+  "letter-i.playWrong": [
+   "That's a different letter. Keep looking for I or i.",
+   null
+  ],
+  "letter-i.sound": [
+   "i, i, insect",
+   "i. i. insect."
+  ],
+  "letter-i.traceLower": [
+   "Now trace small i. Start at the big dot.",
+   null
+  ],
+  "letter-i.traceUpper": [
+   "Trace capital I. Start at the big dot.",
+   null
+  ],
+  "letter-i.upper": [
+   "This is capital I.",
+   null
+  ],
+  "letter-i.wordAsk": [
+   "Which picture starts with the sound \"i\"?",
+   "Which picture starts with i, i, insect?"
+  ],
+  "letter-i.wordIntro": [
+   "Insect starts with the sound \"i\". Insect!",
+   "Insect. Insect starts with i."
+  ],
+  "letter-i.wordWrong": [
+   "That's a different sound. Listen: i, i, insect.",
+   "i. i. insect."
+  ],
+  "letter-k.celebrate": [
+   "You learned the letter K! Well done!",
+   null
+  ],
+  "letter-k.hearIntro": [
+   "The letter k makes the sound \"k\", like at the start of kite. Tap to listen.",
+   null
+  ],
+  "letter-k.hearSay": [
+   "Now you say it: \"k\"! Tap when you have said it.",
+   null
+  ],
+  "letter-k.identifyLower": [
+   "Can you find small k?",
+   null
+  ],
+  "letter-k.identifyUpper": [
+   "Can you find capital K?",
+   null
+  ],
+  "letter-k.lower": [
+   "This is small k.",
+   null
+  ],
+  "letter-k.meetDone": [
+   "Great! Capital K and small k are the same letter.",
+   null
+  ],
+  "letter-k.playIntro": [
+   "Pop every K and k you can find! There is no hurry.",
+   null
+  ],
+  "letter-k.playWrong": [
+   "That's a different letter. Keep looking for K or k.",
+   null
+  ],
+  "letter-k.sound": [
+   "k, k, kite",
+   "k. k. kite."
+  ],
+  "letter-k.traceLower": [
+   "Now trace small k. Start at the big dot.",
+   null
+  ],
+  "letter-k.traceUpper": [
+   "Trace capital K. Start at the big dot.",
+   null
+  ],
+  "letter-k.upper": [
+   "This is capital K.",
+   null
+  ],
+  "letter-k.wordAsk": [
+   "Which picture starts with the sound \"k\"?",
+   "Which picture starts with k, k, kite?"
+  ],
+  "letter-k.wordIntro": [
+   "Kite starts with the sound \"k\". Kite!",
+   "Kite. Kite starts with k."
+  ],
+  "letter-k.wordWrong": [
+   "That's a different sound. Listen: k, k, kite.",
+   "k. k. kite."
+  ],
+  "letter-m.celebrate": [
+   "You learned the letter M! Well done!",
+   null
+  ],
+  "letter-m.hearIntro": [
+   "The letter m makes the sound \"m\", like at the start of moon. Tap to listen.",
+   null
+  ],
+  "letter-m.hearSay": [
+   "Now you say it: \"m\"! Tap when you have said it.",
+   null
+  ],
+  "letter-m.identifyLower": [
+   "Can you find small m?",
+   null
+  ],
+  "letter-m.identifyUpper": [
+   "Can you find capital M?",
+   null
+  ],
+  "letter-m.lower": [
+   "This is small m.",
+   null
+  ],
+  "letter-m.meetDone": [
+   "Great! Capital M and small m are the same letter.",
+   null
+  ],
+  "letter-m.playIntro": [
+   "Pop every M and m you can find! There is no hurry.",
+   null
+  ],
+  "letter-m.playWrong": [
+   "That's a different letter. Keep looking for M or m.",
+   null
+  ],
+  "letter-m.sound": [
+   "m, m, moon",
+   "mmm. mmm. moon."
+  ],
+  "letter-m.traceLower": [
+   "Now trace small m. Start at the big dot.",
+   null
+  ],
+  "letter-m.traceUpper": [
+   "Trace capital M. Start at the big dot.",
+   null
+  ],
+  "letter-m.upper": [
+   "This is capital M.",
+   null
+  ],
+  "letter-m.wordAsk": [
+   "Which picture starts with the sound \"m\"?",
+   "Which picture starts with mmm, mmm, moon?"
+  ],
+  "letter-m.wordIntro": [
+   "Moon starts with the sound \"m\". Moon!",
+   "Moon. Moon starts with mmm."
+  ],
+  "letter-m.wordWrong": [
+   "That's a different sound. Listen: m, m, moon.",
+   "mmm. mmm. moon."
+  ],
+  "letter-n.celebrate": [
+   "You learned the letter N! Well done!",
+   null
+  ],
+  "letter-n.hearIntro": [
+   "The letter n makes the sound \"n\", like at the start of nose. Tap to listen.",
+   null
+  ],
+  "letter-n.hearSay": [
+   "Now you say it: \"n\"! Tap when you have said it.",
+   null
+  ],
+  "letter-n.identifyLower": [
+   "Can you find small n?",
+   null
+  ],
+  "letter-n.identifyUpper": [
+   "Can you find capital N?",
+   null
+  ],
+  "letter-n.lower": [
+   "This is small n.",
+   null
+  ],
+  "letter-n.meetDone": [
+   "Great! Capital N and small n are the same letter.",
+   null
+  ],
+  "letter-n.playIntro": [
+   "Pop every N and n you can find! There is no hurry.",
+   null
+  ],
+  "letter-n.playWrong": [
+   "That's a different letter. Keep looking for N or n.",
+   null
+  ],
+  "letter-n.sound": [
+   "n, n, nose",
+   "nnn. nnn. nose."
+  ],
+  "letter-n.traceLower": [
+   "Now trace small n. Start at the big dot.",
+   null
+  ],
+  "letter-n.traceUpper": [
+   "Trace capital N. Start at the big dot.",
+   null
+  ],
+  "letter-n.upper": [
+   "This is capital N.",
+   null
+  ],
+  "letter-n.wordAsk": [
+   "Which picture starts with the sound \"n\"?",
+   "Which picture starts with nnn, nnn, nose?"
+  ],
+  "letter-n.wordIntro": [
+   "Nose starts with the sound \"n\". Nose!",
+   "Nose. Nose starts with nnn."
+  ],
+  "letter-n.wordWrong": [
+   "That's a different sound. Listen: n, n, nose.",
+   "nnn. nnn. nose."
+  ],
+  "letter-o.celebrate": [
+   "You learned the letter O! Well done!",
+   null
+  ],
+  "letter-o.hearIntro": [
+   "The letter o makes the sound \"o\", like at the start of octopus. Tap to listen.",
+   null
+  ],
+  "letter-o.hearSay": [
+   "Now you say it: \"o\"! Tap when you have said it.",
+   null
+  ],
+  "letter-o.identifyLower": [
+   "Can you find small o?",
+   null
+  ],
+  "letter-o.identifyUpper": [
+   "Can you find capital O?",
+   null
+  ],
+  "letter-o.lower": [
+   "This is small o.",
+   null
+  ],
+  "letter-o.meetDone": [
+   "Great! Capital O and small o are the same letter.",
+   null
+  ],
+  "letter-o.playIntro": [
+   "Pop every O and o you can find! There is no hurry.",
+   null
+  ],
+  "letter-o.playWrong": [
+   "That's a different letter. Keep looking for O or o.",
+   null
+  ],
+  "letter-o.sound": [
+   "o, o, octopus",
+   "o. o. octopus."
+  ],
+  "letter-o.traceLower": [
+   "Now trace small o. Start at the big dot.",
+   null
+  ],
+  "letter-o.traceUpper": [
+   "Trace capital O. Start at the big dot.",
+   null
+  ],
+  "letter-o.upper": [
+   "This is capital O.",
+   null
+  ],
+  "letter-o.wordAsk": [
+   "Which picture starts with the sound \"o\"?",
+   "Which picture starts with o, o, octopus?"
+  ],
+  "letter-o.wordIntro": [
+   "Octopus starts with the sound \"o\". Octopus!",
+   "Octopus. Octopus starts with o."
+  ],
+  "letter-o.wordWrong": [
+   "That's a different sound. Listen: o, o, octopus.",
+   "o. o. octopus."
+  ],
+  "letter-p.celebrate": [
+   "You learned the letter P! Well done!",
+   null
+  ],
+  "letter-p.hearIntro": [
+   "The letter p makes the sound \"p\", like at the start of pig. Tap to listen.",
+   null
+  ],
+  "letter-p.hearSay": [
+   "Now you say it: \"p\"! Tap when you have said it.",
+   null
+  ],
+  "letter-p.identifyLower": [
+   "Can you find small p?",
+   null
+  ],
+  "letter-p.identifyUpper": [
+   "Can you find capital P?",
+   null
+  ],
+  "letter-p.lower": [
+   "This is small p.",
+   null
+  ],
+  "letter-p.meetDone": [
+   "Great! Capital P and small p are the same letter.",
+   null
+  ],
+  "letter-p.playIntro": [
+   "Pop every P and p you can find! There is no hurry.",
+   null
+  ],
+  "letter-p.playWrong": [
+   "That's a different letter. Keep looking for P or p.",
+   null
+  ],
+  "letter-p.sound": [
+   "p, p, pig",
+   "p. p. pig."
+  ],
+  "letter-p.traceLower": [
+   "Now trace small p. Start at the big dot.",
+   null
+  ],
+  "letter-p.traceUpper": [
+   "Trace capital P. Start at the big dot.",
+   null
+  ],
+  "letter-p.upper": [
+   "This is capital P.",
+   null
+  ],
+  "letter-p.wordAsk": [
+   "Which picture starts with the sound \"p\"?",
+   "Which picture starts with p, p, pig?"
+  ],
+  "letter-p.wordIntro": [
+   "Pig starts with the sound \"p\". Pig!",
+   "Pig. Pig starts with p."
+  ],
+  "letter-p.wordWrong": [
+   "That's a different sound. Listen: p, p, pig.",
+   "p. p. pig."
+  ],
+  "letter-s.celebrate": [
+   "You learned the letter S! Well done!",
+   null
+  ],
+  "letter-s.hearIntro": [
+   "The letter s makes the sound \"s\", like at the start of sun. Tap to listen.",
+   null
+  ],
+  "letter-s.hearSay": [
+   "Now you say it: \"s\"! Tap when you have said it.",
+   null
+  ],
+  "letter-s.identifyLower": [
+   "Can you find small s?",
+   null
+  ],
+  "letter-s.identifyUpper": [
+   "Can you find capital S?",
+   null
+  ],
+  "letter-s.lower": [
+   "This is small s.",
+   null
+  ],
+  "letter-s.meetDone": [
+   "Great! Capital S and small s are the same letter.",
+   null
+  ],
+  "letter-s.playIntro": [
+   "Pop every S and s you can find! There is no hurry.",
+   null
+  ],
+  "letter-s.playWrong": [
+   "That's a different letter. Keep looking for S or s.",
+   null
+  ],
+  "letter-s.sound": [
+   "s, s, sun",
+   "sss. sss. sun."
+  ],
+  "letter-s.traceLower": [
+   "Now trace small s. Start at the big dot.",
+   null
+  ],
+  "letter-s.traceUpper": [
+   "Trace capital S. Start at the big dot.",
+   null
+  ],
+  "letter-s.upper": [
+   "This is capital S.",
+   null
+  ],
+  "letter-s.wordAsk": [
+   "Which picture starts with the sound \"s\"?",
+   "Which picture starts with sss, sss, sun?"
+  ],
+  "letter-s.wordIntro": [
+   "Sun starts with the sound \"s\". Sun!",
+   "Sun. Sun starts with sss."
+  ],
+  "letter-s.wordWrong": [
+   "That's a different sound. Listen: s, s, sun.",
+   "sss. sss. sun."
+  ],
+  "letter-t.celebrate": [
+   "You learned the letter T! Well done!",
+   null
+  ],
+  "letter-t.hearIntro": [
+   "The letter t makes the sound \"t\", like at the start of tiger. Tap to listen.",
+   null
+  ],
+  "letter-t.hearSay": [
+   "Now you say it: \"t\"! Tap when you have said it.",
+   null
+  ],
+  "letter-t.identifyLower": [
+   "Can you find small t?",
+   null
+  ],
+  "letter-t.identifyUpper": [
+   "Can you find capital T?",
+   null
+  ],
+  "letter-t.lower": [
+   "This is small t.",
+   null
+  ],
+  "letter-t.meetDone": [
+   "Great! Capital T and small t are the same letter.",
+   null
+  ],
+  "letter-t.playIntro": [
+   "Pop every T and t you can find! There is no hurry.",
+   null
+  ],
+  "letter-t.playWrong": [
+   "That's a different letter. Keep looking for T or t.",
+   null
+  ],
+  "letter-t.sound": [
+   "t, t, tiger",
+   "t. t. tiger."
+  ],
+  "letter-t.traceLower": [
+   "Now trace small t. Start at the big dot.",
+   null
+  ],
+  "letter-t.traceUpper": [
+   "Trace capital T. Start at the big dot.",
+   null
+  ],
+  "letter-t.upper": [
+   "This is capital T.",
+   null
+  ],
+  "letter-t.wordAsk": [
+   "Which picture starts with the sound \"t\"?",
+   "Which picture starts with t, t, tiger?"
+  ],
+  "letter-t.wordIntro": [
+   "Tiger starts with the sound \"t\". Tiger!",
+   "Tiger. Tiger starts with t."
+  ],
+  "letter-t.wordWrong": [
+   "That's a different sound. Listen: t, t, tiger.",
+   "t. t. tiger."
+  ],
+  "letters.identifyHint": [
+   "Here is a hint. Look at the glowing letter!",
+   null
+  ],
+  "letters.meetIntro": [
+   "Tap each letter to meet it.",
+   null
+  ],
+  "letters.playDone": [
+   "You found them all!",
+   null
+  ],
+  "letters.traceDone": [
+   "Lovely tracing!",
+   null
+  ],
+  "letters.traceHelp": [
+   "Watch the dot show the way, then you try.",
+   null
+  ],
+  "letters.welcome": [
+   "Hello! I'm Ollie the owl. Today we will learn a new letter!",
+   null
+  ],
+  "model-an": [
+   "a - n ... an!",
+   "a. nnn. an."
+  ],
+  "model-as": [
+   "a - s ... as!",
+   "a. sss. as."
+  ],
+  "model-at": [
+   "a - t ... at!",
+   "a. t. at."
+  ],
+  "model-cap": [
+   "c - a - p ... cap!",
+   "k. a. p. cap."
+  ],
+  "model-cat": [
+   "c - a - t ... cat!",
+   "k. a. t. cat."
+  ],
+  "model-did": [
+   "d - i - d ... did!",
+   "d. i. d. did."
+  ],
+  "model-dig": [
+   "d - i - g ... dig!",
+   "d. i. g. dig."
+  ],
+  "model-dim": [
+   "d - i - m ... dim!",
+   "d. i. mmm. dim."
+  ],
+  "model-dog": [
+   "d - o - g ... dog!",
+   "d. o. g. dog."
+  ],
+  "model-got": [
+   "g - o - t ... got!",
+   "g. o. t. got."
+  ],
+  "model-in": [
+   "i - n ... in!",
+   "i. nnn. in."
+  ],
+  "model-is": [
+   "i - s ... is!",
+   "i. sss. is."
+  ],
+  "model-it": [
+   "i - t ... it!",
+   "i. t. it."
+  ],
+  "model-kid": [
+   "k - i - d ... kid!",
+   "k. i. d. kid."
+  ],
+  "model-kit": [
+   "k - i - t ... kit!",
+   "k. i. t. kit."
+  ],
+  "model-map": [
+   "m - a - p ... map!",
+   "mmm. a. p. map."
+  ],
+  "model-mat": [
+   "m - a - t ... mat!",
+   "mmm. a. t. mat."
+  ],
+  "model-mop": [
+   "m - o - p ... mop!",
+   "mmm. o. p. mop."
+  ],
+  "model-nap": [
+   "n - a - p ... nap!",
+   "nnn. a. p. nap."
+  ],
+  "model-nip": [
+   "n - i - p ... nip!",
+   "nnn. i. p. nip."
+  ],
+  "model-not": [
+   "n - o - t ... not!",
+   "nnn. o. t. not."
+  ],
+  "model-pan": [
+   "p - a - n ... pan!",
+   "p. a. nnn. pan."
+  ],
+  "model-pat": [
+   "p - a - t ... pat!",
+   "p. a. t. pat."
+  ],
+  "model-pig": [
+   "p - i - g ... pig!",
+   "p. i. g. pig."
+  ],
+  "model-pin": [
+   "p - i - n ... pin!",
+   "p. i. nnn. pin."
+  ],
+  "model-pit": [
+   "p - i - t ... pit!",
+   "p. i. t. pit."
+  ],
+  "model-pot": [
+   "p - o - t ... pot!",
+   "p. o. t. pot."
+  ],
+  "model-sat": [
+   "s - a - t ... sat!",
+   "sss. a. t. sat."
+  ],
+  "model-sit": [
+   "s - i - t ... sit!",
+   "sss. i. t. sit."
+  ],
+  "model-tan": [
+   "t - a - n ... tan!",
+   "t. a. nnn. tan."
+  ],
+  "model-tap": [
+   "t - a - p ... tap!",
+   "t. a. p. tap."
+  ],
+  "model-tin": [
+   "t - i - n ... tin!",
+   "t. i. nnn. tin."
+  ],
+  "model-top": [
+   "t - o - p ... top!",
+   "t. o. p. top."
+  ],
+  "play.celebrate": [
+   "Great playing! Well done!",
+   null
+  ],
+  "play.welcome": [
+   "Let's play the letter pop game! Pop the letters you know.",
+   null
+  ],
+  "pop": [
+   "",
+   "Pop!"
+  ],
+  "reading.blendIntro": [
+   "Tap each letter to hear its sound. Then find the picture.",
+   null
+  ],
+  "reading.blendWrong": [
+   "Nearly! Say the sounds again.",
+   null
+  ],
+  "reading.celebrate": [
+   "You read some words! Well done!",
+   null
+  ],
+  "reading.findHint": [
+   "Here is a hint. Look at the glowing word!",
+   null
+  ],
+  "reading.modelDone": [
+   "Say the sounds, then say them fast. That is reading!",
+   null
+  ],
+  "reading.modelIntro": [
+   "Listen to Ollie read. Tap each word to hear its sounds, then the whole word.",
+   null
+  ],
+  "reading.welcome": [
+   "Hello! I'm Ollie the owl. Today we will read some words!",
+   null
+  ],
+  "sound-a": [
+   "a",
+   "a"
+  ],
+  "sound-c": [
+   "c",
+   "k"
+  ],
+  "sound-d": [
+   "d",
+   "d"
+  ],
+  "sound-g": [
+   "g",
+   "g"
+  ],
+  "sound-i": [
+   "i",
+   "i"
+  ],
+  "sound-k": [
+   "k",
+   "k"
+  ],
+  "sound-m": [
+   "m",
+   "mmm"
+  ],
+  "sound-n": [
+   "n",
+   "nnn"
+  ],
+  "sound-o": [
+   "o",
+   "o"
+  ],
+  "sound-p": [
+   "p",
+   "p"
+  ],
+  "sound-s": [
+   "s",
+   "sss"
+  ],
+  "sound-t": [
+   "t",
+   "t"
+  ],
+  "spell-an": [
+   "Spell the word \"an\".",
+   "Spell the word. an."
+  ],
+  "spell-as": [
+   "Spell the word \"as\".",
+   "Spell the word. as."
+  ],
+  "spell-at": [
+   "Spell the word \"at\".",
+   "Spell the word. at."
+  ],
+  "spell-cap": [
+   "Spell the word \"cap\".",
+   "Spell the word. cap."
+  ],
+  "spell-cat": [
+   "Spell the word \"cat\".",
+   "Spell the word. cat."
+  ],
+  "spell-did": [
+   "Spell the word \"did\".",
+   "Spell the word. did."
+  ],
+  "spell-dig": [
+   "Spell the word \"dig\".",
+   "Spell the word. dig."
+  ],
+  "spell-dim": [
+   "Spell the word \"dim\".",
+   "Spell the word. dim."
+  ],
+  "spell-dog": [
+   "Spell the word \"dog\".",
+   "Spell the word. dog."
+  ],
+  "spell-got": [
+   "Spell the word \"got\".",
+   "Spell the word. got."
+  ],
+  "spell-in": [
+   "Spell the word \"in\".",
+   "Spell the word. in."
+  ],
+  "spell-is": [
+   "Spell the word \"is\".",
+   "Spell the word. is."
+  ],
+  "spell-it": [
+   "Spell the word \"it\".",
+   "Spell the word. it."
+  ],
+  "spell-kid": [
+   "Spell the word \"kid\".",
+   "Spell the word. kid."
+  ],
+  "spell-kit": [
+   "Spell the word \"kit\".",
+   "Spell the word. kit."
+  ],
+  "spell-map": [
+   "Spell the word \"map\".",
+   "Spell the word. map."
+  ],
+  "spell-mat": [
+   "Spell the word \"mat\".",
+   "Spell the word. mat."
+  ],
+  "spell-mop": [
+   "Spell the word \"mop\".",
+   "Spell the word. mop."
+  ],
+  "spell-nap": [
+   "Spell the word \"nap\".",
+   "Spell the word. nap."
+  ],
+  "spell-nip": [
+   "Spell the word \"nip\".",
+   "Spell the word. nip."
+  ],
+  "spell-not": [
+   "Spell the word \"not\".",
+   "Spell the word. not."
+  ],
+  "spell-pan": [
+   "Spell the word \"pan\".",
+   "Spell the word. pan."
+  ],
+  "spell-pat": [
+   "Spell the word \"pat\".",
+   "Spell the word. pat."
+  ],
+  "spell-pig": [
+   "Spell the word \"pig\".",
+   "Spell the word. pig."
+  ],
+  "spell-pin": [
+   "Spell the word \"pin\".",
+   "Spell the word. pin."
+  ],
+  "spell-pit": [
+   "Spell the word \"pit\".",
+   "Spell the word. pit."
+  ],
+  "spell-pot": [
+   "Spell the word \"pot\".",
+   "Spell the word. pot."
+  ],
+  "spell-sat": [
+   "Spell the word \"sat\".",
+   "Spell the word. sat."
+  ],
+  "spell-sit": [
+   "Spell the word \"sit\".",
+   "Spell the word. sit."
+  ],
+  "spell-tan": [
+   "Spell the word \"tan\".",
+   "Spell the word. tan."
+  ],
+  "spell-tap": [
+   "Spell the word \"tap\".",
+   "Spell the word. tap."
+  ],
+  "spell-tin": [
+   "Spell the word \"tin\".",
+   "Spell the word. tin."
+  ],
+  "spell-top": [
+   "Spell the word \"top\".",
+   "Spell the word. top."
+  ],
+  "tryAgain": [
+   "Nearly! Let's look again.",
+   null
+  ],
+  "writing.celebrate": [
+   "You spelled some words! Well done!",
+   null
+  ],
+  "writing.modelDone": [
+   "Say the word, say each sound, and find a letter for each sound. That is spelling!",
+   null
+  ],
+  "writing.modelIntro": [
+   "Listen to the sounds in the word. Each sound gets a letter. Tap the word to hear it.",
+   null
+  ],
+  "writing.spellHint": [
+   "Here is a hint. Look at the glowing letter!",
+   null
+  ],
+  "writing.tryAgain": [
+   "Nearly! Listen to the sounds again.",
+   null
+  ],
+  "writing.welcome": [
+   "Hello! I'm Ollie the owl. Today we will spell some words!",
+   null
+  ]
+ },
+ "forms": {
+  "A": [
+   "2:50,12 46.818,18.909 43.636,25.818 40.455,32.727 37.273,39.636 34.091,46.545 30.909,53.455 27.727,60.364 24.545,67.273 21.364,74.182 18.182,81.091 15,88",
+   "2:50,12 53.182,18.909 56.364,25.818 59.545,32.727 62.727,39.636 65.909,46.545 69.091,53.455 72.273,60.364 75.455,67.273 78.636,74.182 81.818,81.091 85,88",
+   "2:31,62 34.455,62 37.909,62 41.364,62 44.818,62 48.273,62 51.727,62 55.182,62 58.636,62 62.091,62 65.545,62 69,62"
+  ],
+  "C": [
+   "25:79.11,25.574 65.742,15.542 49.403,12.187 33.211,16.128 20.25,26.61 12.996,41.646 12.996,58.354 20.25,73.39 33.211,83.872 49.403,87.813 65.742,84.458 79.11,74.426"
+  ],
+  "D": [
+   "2:26,12 26,18.909 26,25.818 26,32.727 26,39.636 26,46.545 26,53.455 26,60.364 26,67.273 26,74.182 26,81.091 26,88",
+   "27:26,12 41.209,12 56.379,12.607 70.45,18.06 81.281,28.563 87.161,42.457 87.161,57.543 81.281,71.437 70.45,81.94 56.379,87.393 41.209,88 26,88"
+  ],
+  "G": [
+   "25:79.11,25.574 63.514,14.648 44.631,12.621 27.14,19.965 15.372,34.853 12.257,53.609 18.767,71.496 33.209,83.862 51.794,87.703 69.913,82.085 83.077,68.395 88,50",
+   "2:88,52 85.818,52 83.636,52 81.455,52 79.273,52 77.091,52 74.909,52 72.727,52 70.545,52 68.364,52 66.182,52 64,52"
+  ],
+  "I": [
+   "2:50,12 50,18.909 50,25.818 50,32.727 50,39.636 50,46.545 50,53.455 50,60.364 50,67.273 50,74.182 50,81.091 50,88",
+   "2:30,12 33.636,12 37.273,12 40.909,12 44.545,12 48.182,12 51.818,12 55.455,12 59.091,12 62.727,12 66.364,12 70,12",
+   "2:30,88 33.636,88 37.273,88 40.909,88 44.545,88 48.182,88 51.818,88 55.455,88 59.091,88 62.727,88 66.364,88 70,88"
+  ],
+  "K": [
+   "2:26,12 26,18.909 26,25.818 26,32.727 26,39.636 26,46.545 26,53.455 26,60.364 26,67.273 26,74.182 26,81.091 26,88",
+   "2:76,12 71.455,16 66.909,20 62.364,24 57.818,28 53.273,32 48.727,36 44.182,40 39.636,44 35.091,48 30.545,52 26,56",
+   "2:40,44 43.455,48 46.909,52 50.364,56 53.818,60 57.273,64 60.727,68 64.182,72 67.636,76 71.091,80 74.545,84 78,88"
+  ],
+  "M": [
+   "2:24,88 24,81.091 24,74.182 24,67.273 24,60.364 24,53.455 24,46.545 24,39.636 24,32.727 24,25.818 24,18.909 24,12",
+   "2:24,12 26.364,16.364 28.727,20.727 31.091,25.091 33.455,29.455 35.818,33.818 38.182,38.182 40.545,42.545 42.909,46.909 45.273,51.273 47.636,55.636 50,60",
+   "2:50,60 52.364,55.636 54.727,51.273 57.091,46.909 59.455,42.545 61.818,38.182 64.182,33.818 66.545,29.455 68.909,25.091 71.273,20.727 73.636,16.364 76,12",
+   "2:76,12 76,18.909 76,25.818 76,32.727 76,39.636 76,46.545 76,53.455 76,60.364 76,67.273 76,74.182 76,81.091 76,88"
+  ],
+  "N": [
+   "2:24,12 24,18.909 24,25.818 24,32.727 24,39.636 24,46.545 24,53.455 24,60.364 24,67.273 24,74.182 24,81.091 24,88",
+   "2:24,12 28.727,18.909 33.455,25.818 38.182,32.727 42.909,39.636 47.636,46.545 52.364,53.455 57.091,60.364 61.818,67.273 66.545,74.182 71.273,81.091 76,88",
+   "2:76,88 76,81.091 76,74.182 76,67.273 76,60.364 76,53.455 76,46.545 76,39.636 76,32.727 76,25.818 76,18.909 76,12"
+  ],
+  "O": [
+   "25:50,12 29.569,18.189 15.711,34.333 12.706,55.365 21.483,74.724 39.332,86.36 60.668,86.36 78.517,74.724 87.294,55.365 84.289,34.333 70.431,18.189 50,12"
+  ],
+  "P": [
+   "2:28,12 28,18.909 28,25.818 28,32.727 28,39.636 28,46.545 28,53.455 28,60.364 28,67.273 28,74.182 28,81.091 28,88",
+   "27:28,12 38.072,12 48.143,12 58.107,12.997 66.531,18.301 71.357,27.016 71.357,36.984 66.531,45.699 58.107,51.003 48.143,52 38.072,52 28,52"
+  ],
+  "S": [
+   "50:66.454,21.5 55.335,12.834 41.319,14.164 32.068,24.792 32.782,38.863 42.956,48.6 57.044,51.4 67.218,61.137 67.932,75.208 58.681,85.836 44.665,87.166 33.546,78.5"
+  ],
+  "T": [
+   "2:50,12 50,18.909 50,25.818 50,32.727 50,39.636 50,46.545 50,53.455 50,60.364 50,67.273 50,74.182 50,81.091 50,88",
+   "2:20,12 25.455,12 30.909,12 36.364,12 41.818,12 47.273,12 52.727,12 58.182,12 63.636,12 69.091,12 74.545,12 80,12"
+  ],
+  "a": [
+   "25:63.385,36.615 50.506,29.725 35.99,30.83 24.361,39.552 19.242,53.165 22.247,67.43 32.57,77.753 46.835,80.758 60.448,75.639 69.17,64.01 70.275,49.494 63.385,36.615",
+   "2:71,29 71,33.727 71,38.455 71,43.182 71,47.909 71,52.636 71,57.364 71,62.091 71,66.818 71,71.545 71,76.273 71,81"
+  ],
+  "c": [
+   "25:67.619,43.216 59.528,37.144 49.639,35.113 39.838,37.498 31.993,43.843 27.603,52.944 27.603,63.056 31.993,72.157 39.838,78.502 49.639,80.887 59.528,78.856 67.619,72.784"
+  ],
+  "d": [
+   "25:63.385,36.615 50.506,29.725 35.99,30.83 24.361,39.552 19.242,53.165 22.247,67.43 32.57,77.753 46.835,80.758 60.448,75.639 69.17,64.01 70.275,49.494 63.385,36.615",
+   "2:71,12 71,18.273 71,24.545 71,30.818 71,37.091 71,43.364 71,49.636 71,55.909 71,62.182 71,68.455 71,74.727 71,81"
+  ],
+  "g": [
+   "25:63.385,36.615 50.506,29.725 35.99,30.83 24.361,39.552 19.242,53.165 22.247,67.43 32.57,77.753 46.835,80.758 60.448,75.639 69.17,64.01 70.275,49.494 63.385,36.615",
+   "5:71,29 71,37.735 71,46.469 71,55.204 71,63.938 71,72.673 71,81.407 70.918,90.115 65.731,97.049 57.137,98.611 48.565,97.713 40,96"
+  ],
+  "i": [
+   "2:50,40 50,43.818 50,47.636 50,51.455 50,55.273 50,59.091 50,62.909 50,66.727 50,70.545 50,74.364 50,78.182 50,82",
+   "2:50,20 50,20.636 50,21.273 50,21.909 50,22.545 50,23.182 50,23.818 50,24.455 50,25.091 50,25.727 50,26.364 50,27"
+  ],
+  "k": [
+   "2:30,12 30,18.364 30,24.727 30,31.091 30,37.455 30,43.818 30,50.182 30,56.545 30,62.909 30,69.273 30,75.636 30,82",
+   "2:66,40 62.727,42.182 59.455,44.364 56.182,46.545 52.909,48.727 49.636,50.909 46.364,53.091 43.091,55.273 39.818,57.455 36.545,59.636 33.273,61.818 30,64",
+   "2:44,56 46.182,58.364 48.364,60.727 50.545,63.091 52.727,65.455 54.909,67.818 57.091,70.182 59.273,72.545 61.455,74.909 63.636,77.273 65.818,79.636 68,82"
+  ],
+  "m": [
+   "2:24,36 24,40.182 24,44.364 24,48.545 24,52.727 24,56.909 24,61.091 24,65.273 24,69.455 24,73.636 24,77.818 24,82",
+   "7:24,50 26.591,44.169 30.423,39.384 36.061,37.294 41.891,39.069 45.976,43.971 47.538,50.153 48,56.477 48,62.858 48,69.239 48,75.619 48,82",
+   "7:48,52 50.421,45.947 53.742,40.548 58.966,37.138 65.271,38.326 69.445,43.334 71.371,49.483 72,55.924 72,62.443 72,68.962 72,75.481 72,82"
+  ],
+  "n": [
+   "2:32,36 32,40.182 32,44.364 32,48.545 32,52.727 32,56.909 32,61.091 32,65.273 32,69.455 32,73.636 32,77.818 32,82",
+   "8:32,52 34.818,44.956 39.734,39.666 46.544,36.746 54.087,36.033 61.191,38.697 65.908,44.471 67.63,51.673 68,59.239 68,66.826 68,74.413 68,82"
+  ],
+  "o": [
+   "25:50,35 37.634,38.746 29.246,48.517 27.427,61.247 32.74,72.964 43.543,80.007 56.457,80.007 67.26,72.964 72.573,61.247 70.754,48.517 62.366,38.746 50,35"
+  ],
+  "p": [
+   "2:32,30 32,36 32,42 32,48 32,54 32,60 32,66 32,72 32,78 32,84 32,90 32,96",
+   "25:30,52 33.257,41.247 41.754,33.953 52.823,32.372 63.012,36.991 69.137,46.385 69.137,57.615 63.012,67.009 52.823,71.628 41.754,70.047 33.257,62.753 30,52"
+  ],
+  "s": [
+   "50:59.526,41.5 53.089,36.483 44.974,37.253 39.618,43.406 40.032,51.552 45.922,57.189 54.078,58.811 59.968,64.448 60.382,72.594 55.026,78.747 46.911,79.517 40.474,74.5"
+  ],
+  "t": [
+   "5:45,14 45,21.953 45,29.905 45,37.858 45,45.81 45,53.763 45,61.715 45,69.668 45,77.62 47.983,84.96 55.285,87.929 63,86",
+   "2:30,36 32.909,36 35.818,36 38.727,36 41.636,36 44.545,36 47.455,36 50.364,36 53.273,36 56.182,36 59.091,36 62,36"
+  ]
+ },
+ "labels": {
+  "bd-blend-cvc-1": [
+   "Blend three-sound words (set 1)",
+   "blending-decoding"
+  ],
+  "bd-blend-cvc-2": [
+   "Blend three-sound words (set 2)",
+   "blending-decoding"
+  ],
+  "bd-blend-vc": [
+   "Blend two-sound words",
+   "blending-decoding"
+  ],
+  "letter-formation-A": [
+   "Write A and a",
+   "handwriting"
+  ],
+  "letter-formation-C": [
+   "Write C and c",
+   "handwriting"
+  ],
+  "letter-formation-D": [
+   "Write D and d",
+   "handwriting"
+  ],
+  "letter-formation-G": [
+   "Write G and g",
+   "handwriting"
+  ],
+  "letter-formation-I": [
+   "Write I and i",
+   "handwriting"
+  ],
+  "letter-formation-K": [
+   "Write K and k",
+   "handwriting"
+  ],
+  "letter-formation-M": [
+   "Write M and m",
+   "handwriting"
+  ],
+  "letter-formation-N": [
+   "Write N and n",
+   "handwriting"
+  ],
+  "letter-formation-O": [
+   "Write O and o",
+   "handwriting"
+  ],
+  "letter-formation-P": [
+   "Write P and p",
+   "handwriting"
+  ],
+  "letter-formation-S": [
+   "Write S and s",
+   "handwriting"
+  ],
+  "letter-formation-T": [
+   "Write T and t",
+   "handwriting"
+  ],
+  "letter-recognition-A": [
+   "Recognise A and a",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-C": [
+   "Recognise C and c",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-D": [
+   "Recognise D and d",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-G": [
+   "Recognise G and g",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-I": [
+   "Recognise I and i",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-K": [
+   "Recognise K and k",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-M": [
+   "Recognise M and m",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-N": [
+   "Recognise N and n",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-O": [
+   "Recognise O and o",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-P": [
+   "Recognise P and p",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-S": [
+   "Recognise S and s",
+   "alphabet-knowledge"
+  ],
+  "letter-recognition-T": [
+   "Recognise T and t",
+   "alphabet-knowledge"
+  ],
+  "letter-sound-a": [
+   "Say the sound for a",
+   "letter-sounds"
+  ],
+  "letter-sound-c": [
+   "Say the sound for c",
+   "letter-sounds"
+  ],
+  "letter-sound-d": [
+   "Say the sound for d",
+   "letter-sounds"
+  ],
+  "letter-sound-g": [
+   "Say the sound for g",
+   "letter-sounds"
+  ],
+  "letter-sound-i": [
+   "Say the sound for i",
+   "letter-sounds"
+  ],
+  "letter-sound-k": [
+   "Say the sound for k",
+   "letter-sounds"
+  ],
+  "letter-sound-m": [
+   "Say the sound for m",
+   "letter-sounds"
+  ],
+  "letter-sound-n": [
+   "Say the sound for n",
+   "letter-sounds"
+  ],
+  "letter-sound-o": [
+   "Say the sound for o",
+   "letter-sounds"
+  ],
+  "letter-sound-p": [
+   "Say the sound for p",
+   "letter-sounds"
+  ],
+  "letter-sound-s": [
+   "Say the sound for s",
+   "letter-sounds"
+  ],
+  "letter-sound-t": [
+   "Say the sound for t",
+   "letter-sounds"
+  ],
+  "sp-segment-cvc": [
+   "Spell three-sound words",
+   "spelling"
+  ]
+ },
+ "letters": [
+  {
+   "choices": [
+    [
+     "apple",
+     "🍎",
+     true
+    ],
+    [
+     "balloon",
+     "🎈",
+     false
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-a.celebrate",
+    "good": "good",
+    "hearIntro": "letter-a.hearIntro",
+    "hearSay": "letter-a.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-a.identifyLower",
+    "identifyUpper": "letter-a.identifyUpper",
+    "lower": "letter-a.lower",
+    "meetDone": "letter-a.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-a.playIntro",
+    "playWrong": "letter-a.playWrong",
+    "pop": "pop",
+    "sound": "letter-a.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-a.traceLower",
+    "traceUpper": "letter-a.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-a.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-a.wordAsk",
+    "wordIntro": "letter-a.wordIntro",
+    "wordWrong": "letter-a.wordWrong"
+   },
+   "example": [
+    "apple",
+    "🍎"
+   ],
+   "id": "letter-a",
+   "others": [
+    "O",
+    "o",
+    "T",
+    "t",
+    "M",
+    "s",
+    "L"
+   ],
+   "rounds": [
+    [
+     "A",
+     [
+      "A",
+      "O",
+      "T"
+     ]
+    ],
+    [
+     "a",
+     [
+      "o",
+      "a",
+      "t"
+     ]
+    ],
+    [
+     "A",
+     [
+      "M",
+      "L",
+      "A"
+     ]
+    ]
+   ],
+   "soundSpeak": "a",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter A again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "sun",
+     "☀️",
+     true
+    ],
+    [
+     "cat",
+     "🐱",
+     false
+    ],
+    [
+     "moon",
+     "🌙",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-s.celebrate",
+    "good": "good",
+    "hearIntro": "letter-s.hearIntro",
+    "hearSay": "letter-s.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-s.identifyLower",
+    "identifyUpper": "letter-s.identifyUpper",
+    "lower": "letter-s.lower",
+    "meetDone": "letter-s.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-s.playIntro",
+    "playWrong": "letter-s.playWrong",
+    "pop": "pop",
+    "sound": "letter-s.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-s.traceLower",
+    "traceUpper": "letter-s.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-s.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-s.wordAsk",
+    "wordIntro": "letter-s.wordIntro",
+    "wordWrong": "letter-s.wordWrong"
+   },
+   "example": [
+    "sun",
+    "☀️"
+   ],
+   "id": "letter-s",
+   "others": [
+    "O",
+    "o",
+    "T",
+    "t",
+    "M",
+    "a",
+    "L"
+   ],
+   "rounds": [
+    [
+     "S",
+     [
+      "S",
+      "O",
+      "M"
+     ]
+    ],
+    [
+     "s",
+     [
+      "a",
+      "s",
+      "m"
+     ]
+    ],
+    [
+     "S",
+     [
+      "T",
+      "L",
+      "S"
+     ]
+    ]
+   ],
+   "soundSpeak": "sss",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter S again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "tiger",
+     "🐯",
+     true
+    ],
+    [
+     "fish",
+     "🐟",
+     false
+    ],
+    [
+     "moon",
+     "🌙",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-t.celebrate",
+    "good": "good",
+    "hearIntro": "letter-t.hearIntro",
+    "hearSay": "letter-t.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-t.identifyLower",
+    "identifyUpper": "letter-t.identifyUpper",
+    "lower": "letter-t.lower",
+    "meetDone": "letter-t.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-t.playIntro",
+    "playWrong": "letter-t.playWrong",
+    "pop": "pop",
+    "sound": "letter-t.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-t.traceLower",
+    "traceUpper": "letter-t.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-t.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-t.wordAsk",
+    "wordIntro": "letter-t.wordIntro",
+    "wordWrong": "letter-t.wordWrong"
+   },
+   "example": [
+    "tiger",
+    "🐯"
+   ],
+   "id": "letter-t",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "M",
+    "a",
+    "L"
+   ],
+   "rounds": [
+    [
+     "T",
+     [
+      "T",
+      "L",
+      "O"
+     ]
+    ],
+    [
+     "t",
+     [
+      "s",
+      "t",
+      "o"
+     ]
+    ],
+    [
+     "T",
+     [
+      "M",
+      "A",
+      "T"
+     ]
+    ]
+   ],
+   "soundSpeak": "t",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter T again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "pig",
+     "🐷",
+     true
+    ],
+    [
+     "cat",
+     "🐱",
+     false
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-p.celebrate",
+    "good": "good",
+    "hearIntro": "letter-p.hearIntro",
+    "hearSay": "letter-p.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-p.identifyLower",
+    "identifyUpper": "letter-p.identifyUpper",
+    "lower": "letter-p.lower",
+    "meetDone": "letter-p.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-p.playIntro",
+    "playWrong": "letter-p.playWrong",
+    "pop": "pop",
+    "sound": "letter-p.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-p.traceLower",
+    "traceUpper": "letter-p.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-p.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-p.wordAsk",
+    "wordIntro": "letter-p.wordIntro",
+    "wordWrong": "letter-p.wordWrong"
+   },
+   "example": [
+    "pig",
+    "🐷"
+   ],
+   "id": "letter-p",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "M",
+    "a",
+    "L"
+   ],
+   "rounds": [
+    [
+     "P",
+     [
+      "P",
+      "M",
+      "O"
+     ]
+    ],
+    [
+     "p",
+     [
+      "s",
+      "p",
+      "o"
+     ]
+    ],
+    [
+     "P",
+     [
+      "T",
+      "L",
+      "P"
+     ]
+    ]
+   ],
+   "soundSpeak": "p",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter P again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "insect",
+     "🐛",
+     true
+    ],
+    [
+     "dog",
+     "🐶",
+     false
+    ],
+    [
+     "moon",
+     "🌙",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-i.celebrate",
+    "good": "good",
+    "hearIntro": "letter-i.hearIntro",
+    "hearSay": "letter-i.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-i.identifyLower",
+    "identifyUpper": "letter-i.identifyUpper",
+    "lower": "letter-i.lower",
+    "meetDone": "letter-i.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-i.playIntro",
+    "playWrong": "letter-i.playWrong",
+    "pop": "pop",
+    "sound": "letter-i.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-i.traceLower",
+    "traceUpper": "letter-i.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-i.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-i.wordAsk",
+    "wordIntro": "letter-i.wordIntro",
+    "wordWrong": "letter-i.wordWrong"
+   },
+   "example": [
+    "insect",
+    "🐛"
+   ],
+   "id": "letter-i",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "M",
+    "a",
+    "T"
+   ],
+   "rounds": [
+    [
+     "I",
+     [
+      "I",
+      "O",
+      "S"
+     ]
+    ],
+    [
+     "i",
+     [
+      "a",
+      "i",
+      "m"
+     ]
+    ],
+    [
+     "I",
+     [
+      "M",
+      "A",
+      "I"
+     ]
+    ]
+   ],
+   "soundSpeak": "i",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter I again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "nose",
+     "👃",
+     true
+    ],
+    [
+     "fish",
+     "🐟",
+     false
+    ],
+    [
+     "hat",
+     "🎩",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-n.celebrate",
+    "good": "good",
+    "hearIntro": "letter-n.hearIntro",
+    "hearSay": "letter-n.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-n.identifyLower",
+    "identifyUpper": "letter-n.identifyUpper",
+    "lower": "letter-n.lower",
+    "meetDone": "letter-n.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-n.playIntro",
+    "playWrong": "letter-n.playWrong",
+    "pop": "pop",
+    "sound": "letter-n.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-n.traceLower",
+    "traceUpper": "letter-n.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-n.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-n.wordAsk",
+    "wordIntro": "letter-n.wordIntro",
+    "wordWrong": "letter-n.wordWrong"
+   },
+   "example": [
+    "nose",
+    "👃"
+   ],
+   "id": "letter-n",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "P",
+    "a",
+    "T"
+   ],
+   "rounds": [
+    [
+     "N",
+     [
+      "N",
+      "O",
+      "S"
+     ]
+    ],
+    [
+     "n",
+     [
+      "a",
+      "n",
+      "s"
+     ]
+    ],
+    [
+     "N",
+     [
+      "T",
+      "P",
+      "N"
+     ]
+    ]
+   ],
+   "soundSpeak": "nnn",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter N again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "moon",
+     "🌙",
+     true
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ],
+    [
+     "pig",
+     "🐷",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-m.celebrate",
+    "good": "good",
+    "hearIntro": "letter-m.hearIntro",
+    "hearSay": "letter-m.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-m.identifyLower",
+    "identifyUpper": "letter-m.identifyUpper",
+    "lower": "letter-m.lower",
+    "meetDone": "letter-m.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-m.playIntro",
+    "playWrong": "letter-m.playWrong",
+    "pop": "pop",
+    "sound": "letter-m.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-m.traceLower",
+    "traceUpper": "letter-m.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-m.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-m.wordAsk",
+    "wordIntro": "letter-m.wordIntro",
+    "wordWrong": "letter-m.wordWrong"
+   },
+   "example": [
+    "moon",
+    "🌙"
+   ],
+   "id": "letter-m",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "T",
+    "a",
+    "P"
+   ],
+   "rounds": [
+    [
+     "M",
+     [
+      "M",
+      "S",
+      "O"
+     ]
+    ],
+    [
+     "m",
+     [
+      "s",
+      "m",
+      "o"
+     ]
+    ],
+    [
+     "M",
+     [
+      "T",
+      "P",
+      "M"
+     ]
+    ]
+   ],
+   "soundSpeak": "mmm",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter M again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "dog",
+     "🐶",
+     true
+    ],
+    [
+     "cat",
+     "🐱",
+     false
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-d.celebrate",
+    "good": "good",
+    "hearIntro": "letter-d.hearIntro",
+    "hearSay": "letter-d.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-d.identifyLower",
+    "identifyUpper": "letter-d.identifyUpper",
+    "lower": "letter-d.lower",
+    "meetDone": "letter-d.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-d.playIntro",
+    "playWrong": "letter-d.playWrong",
+    "pop": "pop",
+    "sound": "letter-d.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-d.traceLower",
+    "traceUpper": "letter-d.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-d.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-d.wordAsk",
+    "wordIntro": "letter-d.wordIntro",
+    "wordWrong": "letter-d.wordWrong"
+   },
+   "example": [
+    "dog",
+    "🐶"
+   ],
+   "id": "letter-d",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "T",
+    "a",
+    "M"
+   ],
+   "rounds": [
+    [
+     "D",
+     [
+      "D",
+      "O",
+      "S"
+     ]
+    ],
+    [
+     "d",
+     [
+      "a",
+      "d",
+      "s"
+     ]
+    ],
+    [
+     "D",
+     [
+      "T",
+      "P",
+      "D"
+     ]
+    ]
+   ],
+   "soundSpeak": "d",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter D again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "goat",
+     "🐐",
+     true
+    ],
+    [
+     "fish",
+     "🐟",
+     false
+    ],
+    [
+     "moon",
+     "🌙",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-g.celebrate",
+    "good": "good",
+    "hearIntro": "letter-g.hearIntro",
+    "hearSay": "letter-g.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-g.identifyLower",
+    "identifyUpper": "letter-g.identifyUpper",
+    "lower": "letter-g.lower",
+    "meetDone": "letter-g.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-g.playIntro",
+    "playWrong": "letter-g.playWrong",
+    "pop": "pop",
+    "sound": "letter-g.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-g.traceLower",
+    "traceUpper": "letter-g.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-g.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-g.wordAsk",
+    "wordIntro": "letter-g.wordIntro",
+    "wordWrong": "letter-g.wordWrong"
+   },
+   "example": [
+    "goat",
+    "🐐"
+   ],
+   "id": "letter-g",
+   "others": [
+    "O",
+    "o",
+    "S",
+    "s",
+    "T",
+    "a",
+    "M"
+   ],
+   "rounds": [
+    [
+     "G",
+     [
+      "G",
+      "T",
+      "M"
+     ]
+    ],
+    [
+     "g",
+     [
+      "a",
+      "g",
+      "s"
+     ]
+    ],
+    [
+     "G",
+     [
+      "P",
+      "S",
+      "G"
+     ]
+    ]
+   ],
+   "soundSpeak": "g",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter G again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "octopus",
+     "🐙",
+     true
+    ],
+    [
+     "cat",
+     "🐱",
+     false
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-o.celebrate",
+    "good": "good",
+    "hearIntro": "letter-o.hearIntro",
+    "hearSay": "letter-o.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-o.identifyLower",
+    "identifyUpper": "letter-o.identifyUpper",
+    "lower": "letter-o.lower",
+    "meetDone": "letter-o.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-o.playIntro",
+    "playWrong": "letter-o.playWrong",
+    "pop": "pop",
+    "sound": "letter-o.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-o.traceLower",
+    "traceUpper": "letter-o.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-o.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-o.wordAsk",
+    "wordIntro": "letter-o.wordIntro",
+    "wordWrong": "letter-o.wordWrong"
+   },
+   "example": [
+    "octopus",
+    "🐙"
+   ],
+   "id": "letter-o",
+   "others": [
+    "S",
+    "s",
+    "T",
+    "t",
+    "M",
+    "a",
+    "P"
+   ],
+   "rounds": [
+    [
+     "O",
+     [
+      "O",
+      "S",
+      "T"
+     ]
+    ],
+    [
+     "o",
+     [
+      "a",
+      "o",
+      "s"
+     ]
+    ],
+    [
+     "O",
+     [
+      "M",
+      "P",
+      "O"
+     ]
+    ]
+   ],
+   "soundSpeak": "o",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter O again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "cat",
+     "🐱",
+     true
+    ],
+    [
+     "dog",
+     "🐶",
+     false
+    ],
+    [
+     "sun",
+     "☀️",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-c.celebrate",
+    "good": "good",
+    "hearIntro": "letter-c.hearIntro",
+    "hearSay": "letter-c.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-c.identifyLower",
+    "identifyUpper": "letter-c.identifyUpper",
+    "lower": "letter-c.lower",
+    "meetDone": "letter-c.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-c.playIntro",
+    "playWrong": "letter-c.playWrong",
+    "pop": "pop",
+    "sound": "letter-c.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-c.traceLower",
+    "traceUpper": "letter-c.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-c.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-c.wordAsk",
+    "wordIntro": "letter-c.wordIntro",
+    "wordWrong": "letter-c.wordWrong"
+   },
+   "example": [
+    "cat",
+    "🐱"
+   ],
+   "id": "letter-c",
+   "others": [
+    "T",
+    "t",
+    "S",
+    "s",
+    "M",
+    "a",
+    "P"
+   ],
+   "rounds": [
+    [
+     "C",
+     [
+      "C",
+      "T",
+      "M"
+     ]
+    ],
+    [
+     "c",
+     [
+      "t",
+      "c",
+      "m"
+     ]
+    ],
+    [
+     "C",
+     [
+      "P",
+      "S",
+      "C"
+     ]
+    ]
+   ],
+   "soundSpeak": "k",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter C again tomorrow. A little practice goes a long way."
+   ]
+  },
+  {
+   "choices": [
+    [
+     "kite",
+     "🪁",
+     true
+    ],
+    [
+     "fish",
+     "🐟",
+     false
+    ],
+    [
+     "moon",
+     "🌙",
+     false
+    ]
+   ],
+   "cueIds": {
+    "celebrate": "letter-k.celebrate",
+    "good": "good",
+    "hearIntro": "letter-k.hearIntro",
+    "hearSay": "letter-k.hearSay",
+    "identifyHint": "letters.identifyHint",
+    "identifyLower": "letter-k.identifyLower",
+    "identifyUpper": "letter-k.identifyUpper",
+    "lower": "letter-k.lower",
+    "meetDone": "letter-k.meetDone",
+    "meetIntro": "letters.meetIntro",
+    "playDone": "letters.playDone",
+    "playIntro": "letter-k.playIntro",
+    "playWrong": "letter-k.playWrong",
+    "pop": "pop",
+    "sound": "letter-k.sound",
+    "traceDone": "letters.traceDone",
+    "traceHelp": "letters.traceHelp",
+    "traceLower": "letter-k.traceLower",
+    "traceUpper": "letter-k.traceUpper",
+    "tryAgain": "tryAgain",
+    "upper": "letter-k.upper",
+    "welcome": "letters.welcome",
+    "wordAsk": "letter-k.wordAsk",
+    "wordIntro": "letter-k.wordIntro",
+    "wordWrong": "letter-k.wordWrong"
+   },
+   "example": [
+    "kite",
+    "🪁"
+   ],
+   "id": "letter-k",
+   "others": [
+    "T",
+    "t",
+    "S",
+    "s",
+    "M",
+    "a",
+    "P"
+   ],
+   "rounds": [
+    [
+     "K",
+     [
+      "K",
+      "T",
+      "M"
+     ]
+    ],
+    [
+     "k",
+     [
+      "a",
+      "k",
+      "s"
+     ]
+    ],
+    [
+     "K",
+     [
+      "P",
+      "S",
+      "K"
+     ]
+    ]
+   ],
+   "soundSpeak": "k",
+   "wellDone": [
+    "Great work! Ready for the next letter soon.",
+    "Let's visit Letter K again tomorrow. A little practice goes a long way."
+   ]
+  }
+ ],
+ "misc": {
+  "pictures": {
+   "cap": "🧢",
+   "cat": "🐱",
+   "dog": "🐶",
+   "nap": "😴",
+   "pan": "🍳",
+   "pig": "🐷",
+   "pin": "📌",
+   "tap": "🚰"
+  },
+  "play": {
+   "evidence": {
+    "pop-a": [
+     "letter-recognition-A"
+    ],
+    "pop-c": [
+     "letter-recognition-C"
+    ],
+    "pop-d": [
+     "letter-recognition-D"
+    ],
+    "pop-g": [
+     "letter-recognition-G"
+    ],
+    "pop-i": [
+     "letter-recognition-I"
+    ],
+    "pop-k": [
+     "letter-recognition-K"
+    ],
+    "pop-m": [
+     "letter-recognition-M"
+    ],
+    "pop-n": [
+     "letter-recognition-N"
+    ],
+    "pop-o": [
+     "letter-recognition-O"
+    ],
+    "pop-p": [
+     "letter-recognition-P"
+    ],
+    "pop-s": [
+     "letter-recognition-S"
+    ],
+    "pop-t": [
+     "letter-recognition-T"
+    ]
+   },
+   "id": "play-letters",
+   "name": "Letter pop game",
+   "pop": [
+    "pop-a",
+    "pop-s",
+    "pop-t",
+    "pop-p",
+    "pop-i",
+    "pop-n",
+    "pop-m",
+    "pop-d",
+    "pop-g",
+    "pop-o",
+    "pop-c",
+    "pop-k"
+   ]
+  },
+  "sounds": {
+   "a": "a",
+   "c": "k",
+   "d": "d",
+   "g": "g",
+   "i": "i",
+   "k": "k",
+   "m": "mmm",
+   "n": "nnn",
+   "o": "o",
+   "p": "p",
+   "s": "sss",
+   "t": "t"
+  },
+  "wellDone": [
+   "Great reading! More words are coming soon.",
+   "Let's read these words again tomorrow. A little practice goes a long way.",
+   "Great spelling! More words are coming soon.",
+   "Let's spell these words again tomorrow. A little practice goes a long way.",
+   "Great playing! Come back and play again soon.",
+   "Good playing! Playing again helps the letters stick."
+  ]
+ },
+ "order": [
+  {
+   "badge": "Aa",
+   "evidence": {
+    "identify": [
+     "letter-recognition-A"
+    ],
+    "play": [
+     "letter-recognition-A"
+    ],
+    "trace": [
+     "letter-formation-A"
+    ],
+    "word": [
+     "letter-sound-a"
+    ]
+   },
+   "id": "letter-a",
+   "idName": "Letter A",
+   "name": "Letter A",
+   "skills": [
+    "letter-recognition-A",
+    "letter-sound-a",
+    "letter-formation-A"
+   ]
+  },
+  {
+   "badge": "Ss",
+   "evidence": {
+    "identify": [
+     "letter-recognition-S"
+    ],
+    "play": [
+     "letter-recognition-S"
+    ],
+    "trace": [
+     "letter-formation-S"
+    ],
+    "word": [
+     "letter-sound-s"
+    ]
+   },
+   "id": "letter-s",
+   "idName": "Letter S",
+   "name": "Letter S",
+   "skills": [
+    "letter-recognition-S",
+    "letter-sound-s",
+    "letter-formation-S"
+   ]
+  },
+  {
+   "badge": "Tt",
+   "evidence": {
+    "identify": [
+     "letter-recognition-T"
+    ],
+    "play": [
+     "letter-recognition-T"
+    ],
+    "trace": [
+     "letter-formation-T"
+    ],
+    "word": [
+     "letter-sound-t"
+    ]
+   },
+   "id": "letter-t",
+   "idName": "Letter T",
+   "name": "Letter T",
+   "skills": [
+    "letter-recognition-T",
+    "letter-sound-t",
+    "letter-formation-T"
+   ]
+  },
+  {
+   "badge": "Pp",
+   "evidence": {
+    "identify": [
+     "letter-recognition-P"
+    ],
+    "play": [
+     "letter-recognition-P"
+    ],
+    "trace": [
+     "letter-formation-P"
+    ],
+    "word": [
+     "letter-sound-p"
+    ]
+   },
+   "id": "letter-p",
+   "idName": "Letter P",
+   "name": "Letter P",
+   "skills": [
+    "letter-recognition-P",
+    "letter-sound-p",
+    "letter-formation-P"
+   ]
+  },
+  {
+   "badge": "Ii",
+   "evidence": {
+    "identify": [
+     "letter-recognition-I"
+    ],
+    "play": [
+     "letter-recognition-I"
+    ],
+    "trace": [
+     "letter-formation-I"
+    ],
+    "word": [
+     "letter-sound-i"
+    ]
+   },
+   "id": "letter-i",
+   "idName": "Letter I",
+   "name": "Letter I",
+   "skills": [
+    "letter-recognition-I",
+    "letter-sound-i",
+    "letter-formation-I"
+   ]
+  },
+  {
+   "badge": "Nn",
+   "evidence": {
+    "identify": [
+     "letter-recognition-N"
+    ],
+    "play": [
+     "letter-recognition-N"
+    ],
+    "trace": [
+     "letter-formation-N"
+    ],
+    "word": [
+     "letter-sound-n"
+    ]
+   },
+   "id": "letter-n",
+   "idName": "Letter N",
+   "name": "Letter N",
+   "skills": [
+    "letter-recognition-N",
+    "letter-sound-n",
+    "letter-formation-N"
+   ]
+  },
+  {
+   "badge": "at",
+   "evidence": {
+    "find": [
+     "bd-blend-vc"
+    ]
+   },
+   "id": "read-vc",
+   "idName": "Reading two-sound words",
+   "name": "reading two-sound words",
+   "skills": [
+    "bd-blend-vc"
+   ]
+  },
+  {
+   "badge": "sat",
+   "evidence": {
+    "blend": [
+     "bd-blend-cvc-1"
+    ],
+    "find": [
+     "bd-blend-cvc-1"
+    ]
+   },
+   "id": "read-cvc-1",
+   "idName": "Reading three-sound words",
+   "name": "reading three-sound words",
+   "skills": [
+    "bd-blend-cvc-1"
+   ]
+  },
+  {
+   "badge": "✏️",
+   "evidence": {
+    "spell": [
+     "sp-segment-cvc"
+    ]
+   },
+   "id": "write-cvc-1",
+   "idName": "Spelling three-sound words",
+   "name": "spelling three-sound words",
+   "skills": [
+    "sp-segment-cvc"
+   ]
+  },
+  {
+   "badge": "Mm",
+   "evidence": {
+    "identify": [
+     "letter-recognition-M"
+    ],
+    "play": [
+     "letter-recognition-M"
+    ],
+    "trace": [
+     "letter-formation-M"
+    ],
+    "word": [
+     "letter-sound-m"
+    ]
+   },
+   "id": "letter-m",
+   "idName": "Letter M",
+   "name": "Letter M",
+   "skills": [
+    "letter-recognition-M",
+    "letter-sound-m",
+    "letter-formation-M"
+   ]
+  },
+  {
+   "badge": "Dd",
+   "evidence": {
+    "identify": [
+     "letter-recognition-D"
+    ],
+    "play": [
+     "letter-recognition-D"
+    ],
+    "trace": [
+     "letter-formation-D"
+    ],
+    "word": [
+     "letter-sound-d"
+    ]
+   },
+   "id": "letter-d",
+   "idName": "Letter D",
+   "name": "Letter D",
+   "skills": [
+    "letter-recognition-D",
+    "letter-sound-d",
+    "letter-formation-D"
+   ]
+  },
+  {
+   "badge": "Gg",
+   "evidence": {
+    "identify": [
+     "letter-recognition-G"
+    ],
+    "play": [
+     "letter-recognition-G"
+    ],
+    "trace": [
+     "letter-formation-G"
+    ],
+    "word": [
+     "letter-sound-g"
+    ]
+   },
+   "id": "letter-g",
+   "idName": "Letter G",
+   "name": "Letter G",
+   "skills": [
+    "letter-recognition-G",
+    "letter-sound-g",
+    "letter-formation-G"
+   ]
+  },
+  {
+   "badge": "Oo",
+   "evidence": {
+    "identify": [
+     "letter-recognition-O"
+    ],
+    "play": [
+     "letter-recognition-O"
+    ],
+    "trace": [
+     "letter-formation-O"
+    ],
+    "word": [
+     "letter-sound-o"
+    ]
+   },
+   "id": "letter-o",
+   "idName": "Letter O",
+   "name": "Letter O",
+   "skills": [
+    "letter-recognition-O",
+    "letter-sound-o",
+    "letter-formation-O"
+   ]
+  },
+  {
+   "badge": "Cc",
+   "evidence": {
+    "identify": [
+     "letter-recognition-C"
+    ],
+    "play": [
+     "letter-recognition-C"
+    ],
+    "trace": [
+     "letter-formation-C"
+    ],
+    "word": [
+     "letter-sound-c"
+    ]
+   },
+   "id": "letter-c",
+   "idName": "Letter C",
+   "name": "Letter C",
+   "skills": [
+    "letter-recognition-C",
+    "letter-sound-c",
+    "letter-formation-C"
+   ]
+  },
+  {
+   "badge": "Kk",
+   "evidence": {
+    "identify": [
+     "letter-recognition-K"
+    ],
+    "play": [
+     "letter-recognition-K"
+    ],
+    "trace": [
+     "letter-formation-K"
+    ],
+    "word": [
+     "letter-sound-k"
+    ]
+   },
+   "id": "letter-k",
+   "idName": "Letter K",
+   "name": "Letter K",
+   "skills": [
+    "letter-recognition-K",
+    "letter-sound-k",
+    "letter-formation-K"
+   ]
+  },
+  {
+   "badge": "dog",
+   "evidence": {
+    "blend": [
+     "bd-blend-cvc-2"
+    ],
+    "find": [
+     "bd-blend-cvc-2"
+    ]
+   },
+   "id": "read-cvc-2",
+   "idName": "Reading more three-sound words",
+   "name": "reading more three-sound words",
+   "skills": [
+    "bd-blend-cvc-2"
+   ]
+  },
+  {
+   "badge": "🖍️",
+   "evidence": {
+    "spell": [
+     "sp-segment-cvc"
+    ]
+   },
+   "id": "write-cvc-2",
+   "idName": "Spelling more three-sound words",
+   "name": "spelling more three-sound words",
+   "skills": [
+    "sp-segment-cvc"
+   ]
+  }
+ ],
+ "progress": {
+  "aDev": {
+   "next": [
+    "letter-s",
+    "start",
+    false,
+    "Start Letter S"
+   ],
+   "nextReading": null,
+   "nextWriting": null,
+   "play": [
+    "letter-a"
+   ],
+   "rec": [
+    "Start Letter S",
+    "The next letter. A short lesson: meet the letter, hear its sound, and learn to write it.",
+    "letter-s"
+   ],
+   "statuses": [
+    "letter-a:practise::letter-recognition-A",
+    "letter-s:new::",
+    "letter-t:locked::",
+    "letter-p:locked::",
+    "letter-i:locked::",
+    "letter-n:locked::",
+    "read-vc:locked::",
+    "read-cvc-1:locked::",
+    "write-cvc-1:locked::",
+    "letter-m:locked::",
+    "letter-d:locked::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:locked::"
+   ],
+   "tips": [
+    "Look for the letter on signs, packaging and books. Point to it and say its name together.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "allGood": {
+   "next": [
+    "write-cvc-2",
+    "visit",
+    false,
+    "Spelling more three-sound words again"
+   ],
+   "nextReading": "read-cvc-2",
+   "nextWriting": "write-cvc-2",
+   "play": [
+    "letter-a",
+    "letter-s",
+    "letter-t"
+   ],
+   "rec": [
+    "Everything so far is going well",
+    "No practice needed right now. More lessons are coming soon.",
+    null
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:goingWell::",
+    "read-cvc-1:goingWell::",
+    "write-cvc-1:goingWell::",
+    "letter-m:goingWell::",
+    "letter-d:goingWell::",
+    "letter-g:goingWell::",
+    "letter-o:goingWell::",
+    "letter-c:goingWell::",
+    "letter-k:goingWell::",
+    "read-cvc-2:goingWell::",
+    "write-cvc-2:goingWell::"
+   ],
+   "tips": [
+    "Say a short word like \"pin\" and ask your child which sounds they hear, then write the letters together.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "allLetters": {
+   "next": [
+    "read-cvc-2",
+    "start",
+    false,
+    "Start reading more three-sound words"
+   ],
+   "nextReading": "read-cvc-2",
+   "nextWriting": "write-cvc-2",
+   "play": [
+    "letter-a",
+    "letter-s",
+    "letter-t"
+   ],
+   "rec": [
+    "Start reading more three-sound words",
+    "The next step: putting letter sounds together to read short words, using only letters already learned.",
+    "read-cvc-2"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:goingWell::",
+    "read-cvc-1:goingWell::",
+    "write-cvc-1:goingWell::",
+    "letter-m:goingWell::",
+    "letter-d:goingWell::",
+    "letter-g:goingWell::",
+    "letter-o:goingWell::",
+    "letter-c:goingWell::",
+    "letter-k:goingWell::",
+    "read-cvc-2:new::",
+    "write-cvc-2:goingWell::"
+   ],
+   "tips": [
+    "Say the sounds of a short word slowly, like s-a-t, and ask your child to say the whole word.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "asMixed": {
+   "next": [
+    "letter-s",
+    "practise",
+    false,
+    "Practise Letter S"
+   ],
+   "nextReading": null,
+   "nextWriting": null,
+   "play": [
+    "letter-s",
+    "letter-t",
+    "letter-a"
+   ],
+   "rec": [
+    "Practise Letter S again",
+    "Time for a quick review so it sticks: t letter-recognition-s.",
+    "letter-s"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:due:letter-recognition-S:",
+    "letter-t:practise::letter-recognition-T",
+    "letter-p:new::",
+    "letter-i:locked::",
+    "letter-n:locked::",
+    "read-vc:locked::",
+    "read-cvc-1:locked::",
+    "write-cvc-1:locked::",
+    "letter-m:locked::",
+    "letter-d:locked::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:locked::"
+   ],
+   "tips": [
+    "Look for the letter on signs, packaging and books. Point to it and say its name together.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "cvc2Dev": {
+   "next": [
+    "read-cvc-2",
+    "repeat",
+    false,
+    "Reading more three-sound words again"
+   ],
+   "nextReading": "read-cvc-2",
+   "nextWriting": "write-cvc-2",
+   "play": [
+    "letter-a",
+    "letter-s",
+    "letter-t"
+   ],
+   "rec": [
+    "Repeat reading more three-sound words with a little help",
+    "More practice will help with: t bd-blend-cvc-2.",
+    "read-cvc-2"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:goingWell::",
+    "read-cvc-1:goingWell::",
+    "write-cvc-1:goingWell::",
+    "letter-m:goingWell::",
+    "letter-d:goingWell::",
+    "letter-g:goingWell::",
+    "letter-o:goingWell::",
+    "letter-c:goingWell::",
+    "letter-k:goingWell::",
+    "read-cvc-2:practise::bd-blend-cvc-2",
+    "write-cvc-2:goingWell::"
+   ],
+   "tips": [
+    "Say the sounds of a short word slowly, like s-a-t, and ask your child to say the whole word.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "dueMix": {
+   "next": [
+    "read-vc",
+    "practise",
+    false,
+    "Practise reading two-sound words"
+   ],
+   "nextReading": "read-vc",
+   "nextWriting": null,
+   "play": [
+    "letter-k",
+    "letter-d",
+    "letter-a"
+   ],
+   "rec": [
+    "Practise reading two-sound words again",
+    "Time for a quick review so it sticks: t bd-blend-vc.",
+    "read-vc"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:due:bd-blend-vc:",
+    "read-cvc-1:new::",
+    "write-cvc-1:locked::",
+    "letter-m:goingWell::",
+    "letter-d:practise::letter-recognition-D",
+    "letter-g:goingWell::",
+    "letter-o:goingWell::",
+    "letter-c:goingWell::",
+    "letter-k:due:letter-sound-k:",
+    "read-cvc-2:new::",
+    "write-cvc-2:locked::"
+   ],
+   "tips": [
+    "Look for the letter on signs, packaging and books. Point to it and say its name together.",
+    "Say the sounds of a short word slowly, like s-a-t, and ask your child to say the whole word.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "empty": {
+   "next": [
+    "letter-a",
+    "start",
+    true,
+    "Start Letter A"
+   ],
+   "nextReading": null,
+   "nextWriting": null,
+   "play": [],
+   "rec": [
+    "Start Letter A",
+    "A short first lesson: meet the letter, hear its sound, and learn to write it.",
+    "letter-a"
+   ],
+   "statuses": [
+    "letter-a:new::",
+    "letter-s:locked::",
+    "letter-t:locked::",
+    "letter-p:locked::",
+    "letter-i:locked::",
+    "letter-n:locked::",
+    "read-vc:locked::",
+    "read-cvc-1:locked::",
+    "write-cvc-1:locked::",
+    "letter-m:locked::",
+    "letter-d:locked::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:locked::"
+   ],
+   "tips": [
+    "Look for the letter on signs, packaging and books. Point to it and say its name together.",
+    "Play \"I spy\" with the letter's sound: \"I spy something that starts with a, a, a.\"",
+    "Write the letter big with a finger in sand, flour or on your child's back. Start at the top.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "set1Done": {
+   "next": [
+    "read-vc",
+    "start",
+    false,
+    "Start reading two-sound words"
+   ],
+   "nextReading": "read-vc",
+   "nextWriting": null,
+   "play": [
+    "letter-a",
+    "letter-s",
+    "letter-t"
+   ],
+   "rec": [
+    "Start reading two-sound words",
+    "The next step: putting letter sounds together to read short words, using only letters already learned.",
+    "read-vc"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:new::",
+    "read-cvc-1:locked::",
+    "write-cvc-1:locked::",
+    "letter-m:locked::",
+    "letter-d:locked::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:locked::"
+   ],
+   "tips": [
+    "Say the sounds of a short word slowly, like s-a-t, and ask your child to say the whole word.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "set1ReadWrite": {
+   "next": [
+    "letter-m",
+    "start",
+    false,
+    "Start Letter M"
+   ],
+   "nextReading": "read-cvc-1",
+   "nextWriting": "write-cvc-2",
+   "play": [
+    "letter-a",
+    "letter-s",
+    "letter-t"
+   ],
+   "rec": [
+    "Start Letter M",
+    "The next letter. A short lesson: meet the letter, hear its sound, and learn to write it.",
+    "letter-m"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:goingWell::",
+    "read-cvc-1:goingWell::",
+    "write-cvc-1:goingWell::",
+    "letter-m:new::",
+    "letter-d:locked::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:goingWell::"
+   ],
+   "tips": [
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  },
+  "set2Started": {
+   "next": [
+    "letter-d",
+    "start",
+    false,
+    "Start Letter D"
+   ],
+   "nextReading": "read-cvc-1",
+   "nextWriting": "write-cvc-2",
+   "play": [
+    "letter-m",
+    "letter-a",
+    "letter-s"
+   ],
+   "rec": [
+    "Start Letter D",
+    "The next letter. A short lesson: meet the letter, hear its sound, and learn to write it.",
+    "letter-d"
+   ],
+   "statuses": [
+    "letter-a:goingWell::",
+    "letter-s:goingWell::",
+    "letter-t:goingWell::",
+    "letter-p:goingWell::",
+    "letter-i:goingWell::",
+    "letter-n:goingWell::",
+    "read-vc:goingWell::",
+    "read-cvc-1:goingWell::",
+    "write-cvc-1:goingWell::",
+    "letter-m:practise::letter-recognition-M",
+    "letter-d:new::",
+    "letter-g:locked::",
+    "letter-o:locked::",
+    "letter-c:locked::",
+    "letter-k:locked::",
+    "read-cvc-2:locked::",
+    "write-cvc-2:goingWell::"
+   ],
+   "tips": [
+    "Look for the letter on signs, packaging and books. Point to it and say its name together.",
+    "Read a picture book together for ten minutes and talk about the pictures."
+   ]
+  }
+ },
+ "reading": [
+  {
+   "badge": "at",
+   "blend": [],
+   "find": [
+    [
+     "at",
+     [
+      "at",
+      "it",
+      "an"
+     ]
+    ],
+    [
+     "in",
+     [
+      "in",
+      "an",
+      "is"
+     ]
+    ],
+    [
+     "it",
+     [
+      "it",
+      "at",
+      "is"
+     ]
+    ],
+    [
+     "an",
+     [
+      "an",
+      "in",
+      "as"
+     ]
+    ]
+   ],
+   "id": "read-vc",
+   "model": [
+    "at",
+    "in"
+   ],
+   "name": "reading two-sound words",
+   "skill": "bd-blend-vc",
+   "steps": [
+    "welcome",
+    "model",
+    "find"
+   ]
+  },
+  {
+   "badge": "sat",
+   "blend": [
+    [
+     "tap",
+     [
+      "tap",
+      "pin",
+      "pan"
+     ]
+    ],
+    [
+     "pin",
+     [
+      "pin",
+      "nap",
+      "tap"
+     ]
+    ],
+    [
+     "pan",
+     [
+      "pan",
+      "tap",
+      "nap"
+     ]
+    ],
+    [
+     "nap",
+     [
+      "nap",
+      "pan",
+      "pin"
+     ]
+    ]
+   ],
+   "find": [
+    [
+     "sit",
+     [
+      "sit",
+      "sat",
+      "pit"
+     ]
+    ],
+    [
+     "tin",
+     [
+      "tin",
+      "pin",
+      "tan"
+     ]
+    ],
+    [
+     "pat",
+     [
+      "pat",
+      "pit",
+      "tap"
+     ]
+    ],
+    [
+     "nip",
+     [
+      "nip",
+      "nap",
+      "pin"
+     ]
+    ]
+   ],
+   "id": "read-cvc-1",
+   "model": [
+    "sat",
+    "pin"
+   ],
+   "name": "reading three-sound words",
+   "skill": "bd-blend-cvc-1",
+   "steps": [
+    "welcome",
+    "model",
+    "blend",
+    "find"
+   ]
+  },
+  {
+   "badge": "dog",
+   "blend": [
+    [
+     "dog",
+     [
+      "dog",
+      "cat",
+      "pig"
+     ]
+    ],
+    [
+     "cat",
+     [
+      "cat",
+      "cap",
+      "dog"
+     ]
+    ],
+    [
+     "cap",
+     [
+      "cap",
+      "pig",
+      "cat"
+     ]
+    ],
+    [
+     "pig",
+     [
+      "pig",
+      "dog",
+      "cap"
+     ]
+    ]
+   ],
+   "find": [
+    [
+     "mop",
+     [
+      "mop",
+      "map",
+      "top"
+     ]
+    ],
+    [
+     "kid",
+     [
+      "kid",
+      "kit",
+      "did"
+     ]
+    ],
+    [
+     "got",
+     [
+      "got",
+      "pot",
+      "not"
+     ]
+    ],
+    [
+     "dim",
+     [
+      "dim",
+      "dig",
+      "did"
+     ]
+    ]
+   ],
+   "id": "read-cvc-2",
+   "model": [
+    "mat",
+    "dog"
+   ],
+   "name": "reading more three-sound words",
+   "skill": "bd-blend-cvc-2",
+   "steps": [
+    "welcome",
+    "model",
+    "blend",
+    "find"
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "badge": "✏️",
+   "id": "write-cvc-1",
+   "model": [
+    "sit"
+   ],
+   "name": "spelling three-sound words",
+   "skill": "sp-segment-cvc",
+   "spell": [
+    [
+     "sat",
+     [
+      "s",
+      "a",
+      "t",
+      "p",
+      "n"
+     ]
+    ],
+    [
+     "pin",
+     [
+      "p",
+      "i",
+      "n",
+      "t",
+      "s"
+     ]
+    ],
+    [
+     "tap",
+     [
+      "t",
+      "a",
+      "p",
+      "s",
+      "i"
+     ]
+    ],
+    [
+     "pan",
+     [
+      "p",
+      "a",
+      "n",
+      "i",
+      "t"
+     ]
+    ]
+   ],
+   "steps": [
+    "welcome",
+    "model",
+    "spell"
+   ]
+  },
+  {
+   "badge": "🖍️",
+   "id": "write-cvc-2",
+   "model": [
+    "mat"
+   ],
+   "name": "spelling more three-sound words",
+   "skill": "sp-segment-cvc",
+   "spell": [
+    [
+     "dog",
+     [
+      "d",
+      "o",
+      "g",
+      "a",
+      "t"
+     ]
+    ],
+    [
+     "cat",
+     [
+      "c",
+      "a",
+      "t",
+      "o",
+      "k"
+     ]
+    ],
+    [
+     "map",
+     [
+      "m",
+      "a",
+      "p",
+      "d",
+      "i"
+     ]
+    ],
+    [
+     "kid",
+     [
+      "k",
+      "i",
+      "d",
+      "o",
+      "s"
+     ]
+    ]
+   ],
+   "steps": [
+    "welcome",
+    "model",
+    "spell"
+   ]
+  }
+ ]
+}

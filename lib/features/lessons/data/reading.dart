@@ -63,6 +63,10 @@ const Map<String, String> wordPictures = {
   'pin': '📌',
   'pan': '🍳',
   'nap': '😴',
+  'dog': '🐶',
+  'cat': '🐱',
+  'cap': '🧢',
+  'pig': '🐷',
 };
 
 final List<ReadingLesson> readingLessons = [
@@ -99,6 +103,26 @@ final List<ReadingLesson> readingLessons = [
       FindRound('tin', ['pin', 'tan']),
       FindRound('pat', ['pit', 'tap']),
       FindRound('nip', ['nap', 'pin']),
+    ],
+  ),
+  ReadingLesson(
+    id: 'read-cvc-2',
+    name: 'reading more three-sound words',
+    badge: 'dog',
+    skill: 'bd-blend-cvc-2',
+    steps: const ['welcome', 'model', 'blend', 'find'],
+    modelWords: const ['mat', 'dog'],
+    blendRounds: [
+      BlendRound('dog', ['cat', 'pig']),
+      BlendRound('cat', ['cap', 'dog']),
+      BlendRound('cap', ['pig', 'cat']),
+      BlendRound('pig', ['dog', 'cap']),
+    ],
+    findRounds: [
+      FindRound('mop', ['map', 'top']),
+      FindRound('kid', ['kit', 'did']),
+      FindRound('got', ['pot', 'not']),
+      FindRound('dim', ['dig', 'did']),
     ],
   ),
 ];

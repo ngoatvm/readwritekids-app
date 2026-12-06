@@ -80,6 +80,7 @@ String localSkillTitle(String id) {
   }
   if (id == 'bd-blend-vc') return 'Blend two-sound words';
   if (id == 'bd-blend-cvc-1') return 'Blend three-sound words (set 1)';
+  if (id == 'bd-blend-cvc-2') return 'Blend three-sound words (set 2)';
   if (id == 'sp-segment-cvc') return 'Spell three-sound words';
   return id.replaceAll('-', ' ');
 }

@@ -52,9 +52,17 @@ app is the mobile client and talks to the Spring Boot API in the repository root
 - Recorded voice: plays `assets/audio/en-ZA/<cue id>.mp3` when listed in
   `core/audio/recorded_audio.dart` (written by `scripts/audio/sync_recordings.py` in the parent
   repository), otherwise text-to-speech. Package: **audioplayers**
+**Milestone 9 (done, see `../docs/MILESTONE-9.md`)**
+- Letter set 2 (m d g o c k), `read-cvc-2` and `write-cvc-2`. Teaching order explicit in
+  `allLessons` (`data/lessons.dart`)
+- Tests in `test/`: parity snapshot (`parity_test.dart`, export in `parity/lesson_content.dart`),
+  lesson progress, scoring, and widget tests (parent gate, password dialog, spelling, pop game).
+  The snapshot `test/parity/lesson-content.json` is written by `npm run parity:update` in the
+  web app. If the parity test fails, make the same change in the web app
+
 **Not built yet**
 - Subscriptions, offline lesson downloads, content admin
-- More letters and reading (sets 2 to 4, tricky words), stories, comprehension, writing
+- More letters and reading (sets 3 and 4, tricky words), stories, comprehension, writing
 - Recorded en-ZA audio (device text-to-speech is used for now)
 
 Content is a **draft and not yet reviewed by a literacy specialist**
@@ -91,6 +99,7 @@ export PATH="$HOME/development/flutter/bin:$PATH"
 
 flutter pub get
 flutter analyze
+flutter test
 
 # Start the backend first (from the repository root, no Docker needed):
 #   mvn spring-boot:test-run -Dspring-boot.run.main-class=za.co.readwritekids.DevServer

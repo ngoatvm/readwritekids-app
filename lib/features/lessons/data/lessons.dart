@@ -27,7 +27,18 @@ abstract class WordCues {
   Cue get modelDone;
 }
 
-final List<Lesson> allLessons = [...letterLessons, ...readingLessons, ...writingLessons];
+T _byId<T extends Lesson>(List<T> list, String id) => list.firstWhere((l) => l.id == id);
+
+/// Teaching order: set 1 letters, first reading and spelling, then set 2 letters and its words.
+final List<Lesson> allLessons = [
+  ...letterSet1,
+  _byId(readingLessons, 'read-vc'),
+  _byId(readingLessons, 'read-cvc-1'),
+  _byId(writingLessons, 'write-cvc-1'),
+  ...letterSet2,
+  _byId(readingLessons, 'read-cvc-2'),
+  _byId(writingLessons, 'write-cvc-2'),
+];
 
 Lesson? lessonById(String? id) {
   for (final l in allLessons) {

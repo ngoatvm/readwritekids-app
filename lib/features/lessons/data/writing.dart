@@ -58,6 +58,20 @@ final List<WritingLesson> writingLessons = [
       SpellRound('pan', ['i', 't']),
     ],
   ),
+  WritingLesson(
+    id: 'write-cvc-2',
+    name: 'spelling more three-sound words',
+    badge: '🖍️',
+    skill: 'sp-segment-cvc',
+    steps: const ['welcome', 'model', 'spell'],
+    modelWords: const ['mat'],
+    spellRounds: [
+      SpellRound('dog', ['a', 't']),
+      SpellRound('cat', ['o', 'k']),
+      SpellRound('map', ['d', 'i']),
+      SpellRound('kid', ['o', 's']),
+    ],
+  ),
 ];
 
 /// Everything a writing lesson says. [Cue.text] is the caption and the text-to-speech fallback.
