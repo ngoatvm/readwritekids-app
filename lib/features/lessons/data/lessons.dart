@@ -1,8 +1,11 @@
+import '../../../core/audio/audio_service.dart';
 import 'letters.dart';
 import 'reading.dart';
+import 'writing.dart';
 
-/// A lesson of any kind. Every lesson in teaching order: the letters, then reading. Each lesson
-/// unlocks once the one before it has been practised (lesson_progress.dart).
+/// A lesson of any kind. Every lesson in teaching order: the letters, then reading, then writing.
+/// Each lesson unlocks once the one before it has been practised (lesson_progress.dart). The
+/// letter pop game (play_game.dart) is a review game outside this order.
 ///
 /// KEEP IN SYNC with web/src/lib/lessons.ts.
 abstract class Lesson {
@@ -12,7 +15,19 @@ abstract class Lesson {
   List<String> get skillIds;
 }
 
-final List<Lesson> allLessons = [...letterLessons, ...readingLessons];
+/// A reading or writing lesson: shares the welcome and model steps.
+abstract class WordLesson extends Lesson {
+  List<String> get modelWords;
+}
+
+/// The cues the shared welcome and model steps need.
+abstract class WordCues {
+  Cue get welcome;
+  Cue get modelIntro;
+  Cue get modelDone;
+}
+
+final List<Lesson> allLessons = [...letterLessons, ...readingLessons, ...writingLessons];
 
 Lesson? lessonById(String? id) {
   for (final l in allLessons) {
@@ -23,6 +38,9 @@ Lesson? lessonById(String? id) {
 
 /// Which step gives evidence for which skill. Listening-only steps give none. Same as the backend.
 Map<String, List<String>> stepEvidence(String lessonId) {
+  if (lessonId == 'play-letters') {
+    return {for (final x in letterLessons) 'pop-${x.lower}': [x.recognitionSkill]};
+  }
   final l = lessonById(lessonId);
   return switch (l) {
     LetterLesson() => {
@@ -35,14 +53,27 @@ Map<String, List<String>> stepEvidence(String lessonId) {
         for (final s in l.steps)
           if (s == 'blend' || s == 'find') s: [l.skill],
       },
+    WritingLesson() => {
+        'spell': [l.skill],
+      },
     _ => const {},
   };
 }
 
-/// "Letter S" or "reading two-sound words", for use in sentences.
-String lessonName(Lesson l) => l is LetterLesson ? 'Letter ${l.upper}' : (l as ReadingLesson).name;
+/// "Letter S", "reading two-sound words" or "spelling three-sound words", for use in sentences.
+String lessonName(Lesson l) => switch (l) {
+      LetterLesson() => 'Letter ${l.upper}',
+      ReadingLesson() => l.name,
+      WritingLesson() => l.name,
+      _ => l.id,
+    };
 
-/// Short text for the Journey node and Home card: "Ss" or "sat".
-String lessonBadge(Lesson l) => l is LetterLesson ? '${l.upper}${l.lower}' : (l as ReadingLesson).badge;
+/// Short text for the Journey node and Home card: "Ss", "sat" or a pencil.
+String lessonBadge(Lesson l) => switch (l) {
+      LetterLesson() => '${l.upper}${l.lower}',
+      ReadingLesson() => l.badge,
+      WritingLesson() => l.badge,
+      _ => l.id,
+    };
 
 String capitalise(String s) => s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);

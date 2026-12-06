@@ -46,6 +46,12 @@ app is the mobile client and talks to the Spring Boot API in the repository root
 - First reading: two blending lessons after the letters (two-sound and three-sound words),
   content in `features/lessons/data/reading.dart`, steps in `presentation/steps/reading/`
 - The Read tile on Home opens the next reading lesson once the letters are done
+**Milestone 8 (done, see `../docs/MILESTONE-8.md`)**
+- Write tile: first spelling lesson (`data/writing.dart`, `presentation/steps/reading/spell_step.dart`)
+- Play tile: the letter pop game, a review of up to three known letters (`data/play_game.dart`)
+- Recorded voice: plays `assets/audio/en-ZA/<cue id>.mp3` when listed in
+  `core/audio/recorded_audio.dart` (written by `scripts/audio/sync_recordings.py` in the parent
+  repository), otherwise text-to-speech. Package: **audioplayers**
 **Not built yet**
 - Subscriptions, offline lesson downloads, content admin
 - More letters and reading (sets 2 to 4, tricky words), stories, comprehension, writing

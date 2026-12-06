@@ -1,5 +1,6 @@
 import '../../lessons/data/lesson_models.dart';
 import '../../lessons/data/reading.dart';
+import '../../lessons/data/writing.dart';
 
 class DashboardSkill {
   final String skillId;
@@ -53,8 +54,12 @@ class DashboardData {
 /// Display name for a lesson id.
 String lessonNameForId(String lessonId) {
   if (lessonId.startsWith('letter-')) return 'Letter ${lessonId.substring(7).toUpperCase()}';
+  if (lessonId == 'play-letters') return 'Letter pop game';
   for (final r in readingLessons) {
     if (r.id == lessonId) return r.name[0].toUpperCase() + r.name.substring(1);
+  }
+  for (final w in writingLessons) {
+    if (w.id == lessonId) return w.name[0].toUpperCase() + w.name.substring(1);
   }
   return lessonId;
 }
@@ -75,6 +80,7 @@ String localSkillTitle(String id) {
   }
   if (id == 'bd-blend-vc') return 'Blend two-sound words';
   if (id == 'bd-blend-cvc-1') return 'Blend three-sound words (set 1)';
+  if (id == 'sp-segment-cvc') return 'Spell three-sound words';
   return id.replaceAll('-', ' ');
 }
 
@@ -83,5 +89,6 @@ String localSkillStrand(String id) {
   if (id.startsWith('letter-sound')) return 'letter-sounds';
   if (id.startsWith('letter-formation')) return 'handwriting';
   if (id.startsWith('bd-')) return 'blending-decoding';
+  if (id.startsWith('sp-')) return 'spelling';
   return 'unknown';
 }

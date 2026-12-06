@@ -87,6 +87,8 @@ final List<LetterLesson> letterLessons = [
 String _cap(String w) => w.isEmpty ? w : w[0].toUpperCase() + w.substring(1);
 
 /// Everything the lesson says. [Cue.text] is the caption and the text-to-speech fallback.
+/// Each id names exactly one spoken line, so it is also the recording's file name
+/// (see docs/audio/VOICE_RECORDING_BRIEF.md). Lines that differ by letter start with the lesson id.
 class LessonCues {
   final Cue welcome, meetIntro, upper, lower, meetDone, hearIntro, sound, hearSay;
   final Cue identifyUpper, identifyLower, identifyHint, tryAgain, good;
@@ -128,32 +130,32 @@ class LessonCues {
     final w = l.exampleWord.word;
     final cw = _cap(w);
     return LessonCues._(
-      welcome: const Cue('welcome', "Hello! I'm Ollie the owl. Today we will learn a new letter!"),
-      meetIntro: const Cue('meetIntro', 'Tap each letter to meet it.'),
-      upper: Cue('upper', 'This is capital $u.'),
-      lower: Cue('lower', 'This is small $s.'),
-      meetDone: Cue('meetDone', 'Great! Capital $u and small $s are the same letter.'),
-      hearIntro: Cue('hearIntro', 'The letter $s makes the sound "$s", like at the start of $w. Tap to listen.'),
-      sound: Cue('sound', '$s, $s, $w', speak: '$say. $say. $w.'),
-      hearSay: Cue('hearSay', 'Now you say it: "$s"! Tap when you have said it.'),
-      identifyUpper: Cue('identifyUpper', 'Can you find capital $u?'),
-      identifyLower: Cue('identifyLower', 'Can you find small $s?'),
-      identifyHint: const Cue('identifyHint', 'Here is a hint. Look at the glowing letter!'),
+      welcome: const Cue('letters.welcome', "Hello! I'm Ollie the owl. Today we will learn a new letter!"),
+      meetIntro: const Cue('letters.meetIntro', 'Tap each letter to meet it.'),
+      upper: Cue('${l.id}.upper', 'This is capital $u.'),
+      lower: Cue('${l.id}.lower', 'This is small $s.'),
+      meetDone: Cue('${l.id}.meetDone', 'Great! Capital $u and small $s are the same letter.'),
+      hearIntro: Cue('${l.id}.hearIntro', 'The letter $s makes the sound "$s", like at the start of $w. Tap to listen.'),
+      sound: Cue('${l.id}.sound', '$s, $s, $w', speak: '$say. $say. $w.'),
+      hearSay: Cue('${l.id}.hearSay', 'Now you say it: "$s"! Tap when you have said it.'),
+      identifyUpper: Cue('${l.id}.identifyUpper', 'Can you find capital $u?'),
+      identifyLower: Cue('${l.id}.identifyLower', 'Can you find small $s?'),
+      identifyHint: const Cue('letters.identifyHint', 'Here is a hint. Look at the glowing letter!'),
       tryAgain: const Cue('tryAgain', "Nearly! Let's look again."),
       good: const Cue('good', 'Yes! Well done!'),
-      traceUpper: Cue('traceUpper', 'Trace capital $u. Start at the big dot.'),
-      traceLower: Cue('traceLower', 'Now trace small $s. Start at the big dot.'),
-      traceHelp: const Cue('traceHelp', 'Watch the dot show the way, then you try.'),
-      traceDone: const Cue('traceDone', 'Lovely tracing!'),
-      wordIntro: Cue('wordIntro', '$cw starts with the sound "$s". $cw!', speak: '$cw. $cw starts with $say.'),
-      wordAsk: Cue('wordAsk', 'Which picture starts with the sound "$s"?',
+      traceUpper: Cue('${l.id}.traceUpper', 'Trace capital $u. Start at the big dot.'),
+      traceLower: Cue('${l.id}.traceLower', 'Now trace small $s. Start at the big dot.'),
+      traceHelp: const Cue('letters.traceHelp', 'Watch the dot show the way, then you try.'),
+      traceDone: const Cue('letters.traceDone', 'Lovely tracing!'),
+      wordIntro: Cue('${l.id}.wordIntro', '$cw starts with the sound "$s". $cw!', speak: '$cw. $cw starts with $say.'),
+      wordAsk: Cue('${l.id}.wordAsk', 'Which picture starts with the sound "$s"?',
           speak: 'Which picture starts with $say, $say, $w?'),
-      wordWrong: Cue('wordWrong', "That's a different sound. Listen: $s, $s, $w.", speak: '$say. $say. $w.'),
-      playIntro: Cue('playIntro', 'Pop every $u and $s you can find! There is no hurry.'),
-      playWrong: Cue('playWrong', "That's a different letter. Keep looking for $u or $s."),
-      playDone: const Cue('playDone', 'You found them all!'),
+      wordWrong: Cue('${l.id}.wordWrong', "That's a different sound. Listen: $s, $s, $w.", speak: '$say. $say. $w.'),
+      playIntro: Cue('${l.id}.playIntro', 'Pop every $u and $s you can find! There is no hurry.'),
+      playWrong: Cue('${l.id}.playWrong', "That's a different letter. Keep looking for $u or $s."),
+      playDone: const Cue('letters.playDone', 'You found them all!'),
       pop: const Cue('pop', '', speak: 'Pop!'),
-      celebrate: Cue('celebrate', 'You learned the letter $u! Well done!'),
+      celebrate: Cue('${l.id}.celebrate', 'You learned the letter $u! Well done!'),
     );
   }
 }

@@ -6,9 +6,10 @@ import '../../learner/data/learner_models.dart';
 import '../../lessons/application/lesson_progress.dart';
 import '../../lessons/data/letters.dart';
 import '../../lessons/data/reading.dart';
+import '../../lessons/data/writing.dart';
 
-/// Stickers for effort and finishing: one per letter practised, a tracing star, and a reading
-/// star.
+/// Stickers for effort and finishing: one per letter practised, a tracing star, a reading star
+/// and a spelling star.
 /// Nothing is ever taken away.
 class RewardsTab extends StatelessWidget {
   final LearnerState learner;
@@ -20,6 +21,7 @@ class RewardsTab extends StatelessWidget {
     final letters = progress.where((p) => p.lesson is LetterLesson).toList();
     final anyLetter = letters.any((p) => p.started);
     final anyReading = progress.any((p) => p.lesson is ReadingLesson && p.started);
+    final anyWriting = progress.any((p) => p.lesson is WritingLesson && p.started);
     return ScreenBody(children: [
       Text('My stickers', style: Theme.of(context).textTheme.headlineMedium),
       GridView.count(
@@ -34,6 +36,7 @@ class RewardsTab extends StatelessWidget {
             _Sticker(icon: '🌟', label: 'Letter ${(p.lesson as LetterLesson).upper} explorer', got: p.started),
           _Sticker(icon: '✏️', label: 'Tracing star', got: anyLetter),
           _Sticker(icon: '📖', label: 'Word reader', got: anyReading),
+          _Sticker(icon: '🖍️', label: 'Word speller', got: anyWriting),
         ],
       ),
       Text('Stickers are for effort and finishing. Nothing is ever taken away.',

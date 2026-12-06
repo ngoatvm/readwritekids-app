@@ -26,7 +26,7 @@ class FindRound {
   FindRound(this.word, List<String> others) : opts = [word, ...others];
 }
 
-class ReadingLesson extends Lesson {
+class ReadingLesson extends WordLesson {
   @override
   final String id;
 
@@ -37,6 +37,7 @@ class ReadingLesson extends Lesson {
   final String badge;
   final String skill;
   final List<String> steps;
+  @override
   final List<String> modelWords;
   final List<BlendRound> blendRounds;
   final List<FindRound> findRounds;
@@ -111,18 +112,21 @@ String soundOf(String letter) {
 }
 
 /// Everything a reading lesson says. [Cue.text] is the caption and the text-to-speech fallback.
-class ReadingCues {
+class ReadingCues implements WordCues {
   const ReadingCues();
-  final Cue welcome = const Cue('welcome', "Hello! I'm Ollie the owl. Today we will read some words!");
+  @override
+  final Cue welcome = const Cue('reading.welcome', "Hello! I'm Ollie the owl. Today we will read some words!");
+  @override
   final Cue modelIntro =
-      const Cue('modelIntro', 'Listen to Ollie read. Tap each word to hear its sounds, then the whole word.');
-  final Cue modelDone = const Cue('modelDone', 'Say the sounds, then say them fast. That is reading!');
-  final Cue blendIntro = const Cue('blendIntro', 'Tap each letter to hear its sound. Then find the picture.');
-  final Cue blendWrong = const Cue('blendWrong', 'Nearly! Say the sounds again.');
-  final Cue findHint = const Cue('findHint', 'Here is a hint. Look at the glowing word!');
+      const Cue('reading.modelIntro', 'Listen to Ollie read. Tap each word to hear its sounds, then the whole word.');
+  @override
+  final Cue modelDone = const Cue('reading.modelDone', 'Say the sounds, then say them fast. That is reading!');
+  final Cue blendIntro = const Cue('reading.blendIntro', 'Tap each letter to hear its sound. Then find the picture.');
+  final Cue blendWrong = const Cue('reading.blendWrong', 'Nearly! Say the sounds again.');
+  final Cue findHint = const Cue('reading.findHint', 'Here is a hint. Look at the glowing word!');
   final Cue tryAgain = const Cue('tryAgain', "Nearly! Let's look again.");
   final Cue good = const Cue('good', 'Yes! Well done!');
-  final Cue celebrate = const Cue('celebrate', 'You read some words! Well done!');
+  final Cue celebrate = const Cue('reading.celebrate', 'You read some words! Well done!');
 }
 
 /// Sounds, then the word: "s - a - t ... sat!"

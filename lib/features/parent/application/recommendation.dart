@@ -1,6 +1,8 @@
 import '../../lessons/application/lesson_progress.dart';
 import '../../lessons/data/lessons.dart';
 import '../../lessons/data/letters.dart';
+import '../../lessons/data/reading.dart';
+import '../../lessons/data/writing.dart';
 import '../data/dashboard_models.dart';
 
 /// A plain-language next step for the caregiver, with the reason. Rule-based and explainable,
@@ -23,6 +25,8 @@ const _startFirst = 'A short first lesson: meet the letter, hear its sound, and 
 const _startLetter = 'The next letter. A short lesson: meet the letter, hear its sound, and learn to write it.';
 const _startReading =
     'The next step: putting letter sounds together to read short words, using only letters already learned.';
+const _startWriting =
+    'The next step: hearing the sounds in a short word and choosing a letter for each one (spelling).';
 
 Recommendation recommendNext(DashboardData d) {
   final progress = lessonProgress(_views(d));
@@ -42,7 +46,9 @@ Recommendation recommendNext(DashboardData d) {
             ? _startFirst
             : n.lesson is LetterLesson
                 ? _startLetter
-                : _startReading,
+                : n.lesson is ReadingLesson
+                    ? _startReading
+                    : _startWriting,
         lessonId: n.lesson.id,
       ),
     NextKind.repeat => Recommendation(
@@ -75,8 +81,11 @@ List<String> homePracticeTips(DashboardData d) {
   if (strands.contains('handwriting') || d.attemptCount == 0) {
     tips.add('Write the letter big with a finger in sand, flour or on your child\'s back. Start at the top.');
   }
-  if (strands.contains('blending-decoding') || next is! LetterLesson) {
+  if (strands.contains('blending-decoding') || next is ReadingLesson) {
     tips.add('Say the sounds of a short word slowly, like s-a-t, and ask your child to say the whole word.');
+  }
+  if (strands.contains('spelling') || next is WritingLesson) {
+    tips.add('Say a short word like "pin" and ask your child which sounds they hear, then write the letters together.');
   }
   tips.add('Read a picture book together for ten minutes and talk about the pictures.');
   return tips;

@@ -8,7 +8,9 @@ import '../../lessons/application/lesson_progress.dart';
 import '../../lessons/data/lesson_models.dart';
 import '../../lessons/data/lessons.dart';
 import '../../lessons/data/letters.dart';
+import '../../lessons/data/play_game.dart';
 import '../../lessons/data/reading.dart';
+import '../../lessons/data/writing.dart';
 import '../../../shared/widgets/avatar_badge.dart';
 
 class HomeTab extends StatelessWidget {
@@ -38,10 +40,17 @@ class HomeTab extends StatelessWidget {
         ? null
         : suggested is LetterLesson
             ? wellDoneText(suggested, outcome)
-            : readingWellDone(outcome);
-    final reading = progress.where((p) => p.lesson is ReadingLesson).toList();
-    final nextReading =
-        reading.any((p) => p.status != LessonStatus.locked) ? nextLesson(reading) : null;
+            : suggested is ReadingLesson
+                ? readingWellDone(outcome)
+                : writingWellDone(outcome);
+    NextLesson? nextOfKind(bool Function(Lesson) kind) {
+      final mine = progress.where((p) => kind(p.lesson)).toList();
+      return mine.any((p) => p.status != LessonStatus.locked) ? nextLesson(mine) : null;
+    }
+
+    final nextReading = nextOfKind((l) => l is ReadingLesson);
+    final nextWriting = nextOfKind((l) => l is WritingLesson);
+    final playGame = playGameFor(progress);
 
     return ScreenBody(children: [
       Row(children: [
@@ -113,8 +122,10 @@ class HomeTab extends StatelessWidget {
           _Tile('🧩', 'Learn', onOpenJourney, color: AppColors.teal),
           _Tile('📖', 'Read', nextReading == null ? null : () => onStartLesson(nextReading.lesson.id),
               color: nextReading == null ? null : AppColors.teal, note: 'Learn the letters first'),
-          const _Tile('✏️', 'Write', null),
-          const _Tile('🎈', 'Play', null),
+          _Tile('✏️', 'Write', nextWriting == null ? null : () => onStartLesson(nextWriting.lesson.id),
+              color: nextWriting == null ? null : AppColors.teal, note: 'Learn to read words first'),
+          _Tile('🎈', 'Play', playGame == null ? null : () => onStartLesson(playGame.id),
+              color: playGame == null ? null : AppColors.teal, note: 'Learn a letter first'),
         ],
       ),
     ]);

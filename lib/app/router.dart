@@ -9,6 +9,8 @@ import '../features/auth/presentation/register_screen.dart';
 import '../features/home/presentation/home_shell.dart';
 import '../features/learner/application/learner_controller.dart';
 import '../features/lessons/application/lesson_progress.dart';
+import '../features/lessons/data/lessons.dart';
+import '../features/lessons/data/play_game.dart';
 import '../features/lessons/presentation/lesson_player_screen.dart';
 import '../features/onboarding/application/onboarding_providers.dart';
 import '../features/onboarding/presentation/child_setup_screen.dart';
@@ -74,13 +76,20 @@ class _LessonRoute extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     // Read once: watching would rebuild the lesson from step one when a result is saved.
     final skills = ref.read(learnerControllerProvider).skills;
-    final entry = lessonProgress(skillViews(skills)).where((p) => p.lesson.id == lessonId).firstOrNull;
-    if (entry == null || entry.status == LessonStatus.locked) {
+    final progress = lessonProgress(skillViews(skills));
+    final Lesson? lesson;
+    if (lessonId == playGameId) {
+      lesson = playGameFor(progress);
+    } else {
+      final entry = progress.where((p) => p.lesson.id == lessonId).firstOrNull;
+      lesson = entry == null || entry.status == LessonStatus.locked ? null : entry.lesson;
+    }
+    if (lesson == null) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (context.mounted) context.go('/');
       });
       return const Scaffold(body: SizedBox.shrink());
     }
-    return LessonPlayerScreen(key: ValueKey(entry.lesson.id), lesson: entry.lesson);
+    return LessonPlayerScreen(key: ValueKey(lesson.id), lesson: lesson);
   }
 }

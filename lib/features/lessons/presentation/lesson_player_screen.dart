@@ -13,7 +13,10 @@ import '../application/adaptive.dart';
 import '../data/lesson_models.dart';
 import '../data/lessons.dart';
 import '../data/letters.dart';
+import '../data/play_game.dart';
 import '../data/reading.dart';
+import '../data/writing.dart';
+import 'steps/reading/spell_step.dart';
 import 'steps/reading/blend_step.dart';
 import 'steps/reading/find_step.dart';
 import 'steps/reading/model_step.dart';
@@ -41,9 +44,12 @@ class LessonPlayerScreen extends ConsumerStatefulWidget {
 
 class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
   late final List<(String, _StepBuilder)> _steps = _stepsFor(widget.lesson);
-  late final Cue _celebrate = widget.lesson is LetterLesson
-      ? LessonCues.of(widget.lesson as LetterLesson).celebrate
-      : const ReadingCues().celebrate;
+  late final Cue _celebrate = switch (widget.lesson) {
+    final LetterLesson l => LessonCues.of(l).celebrate,
+    WritingLesson() => const WritingCues().celebrate,
+    PlayGame() => const PlayCues().celebrate,
+    _ => const ReadingCues().celebrate,
+  };
 
   /// The steps of a lesson, with their content bound in.
   static List<(String, _StepBuilder)> _stepsFor(Lesson lesson) {
@@ -57,6 +63,31 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
         ('trace', (d) => TraceStep(lesson: lesson, cues: c, onDone: d)),
         ('word', (d) => WordStep(lesson: lesson, cues: c, onDone: d)),
         ('play', (d) => PlayStep(lesson: lesson, cues: c, onDone: d)),
+      ];
+    }
+    if (lesson is PlayGame) {
+      const c = PlayCues();
+      return [
+        ('welcome', (d) => _PlayWelcome(cue: c.welcome, onDone: d)),
+        for (final l in lesson.letters)
+          () {
+            final lc = LessonCues.of(l);
+            return (popStepId(l), (StepDone d) => PlayStep(lesson: l, cues: lc, onDone: d));
+          }(),
+      ];
+    }
+    if (lesson is WritingLesson) {
+      const c = WritingCues();
+      return [
+        for (final id in lesson.steps)
+          (
+            id,
+            switch (id) {
+              'welcome' => (d) => ReadingWelcomeStep(lesson: lesson, cues: c, onDone: d),
+              'model' => (d) => ModelStep(lesson: lesson, cues: c, onDone: d),
+              _ => (d) => SpellStep(lesson: lesson, cues: c, onDone: d),
+            },
+          ),
       ];
     }
     final r = lesson as ReadingLesson;
@@ -208,11 +239,32 @@ class _Celebrate extends StatelessWidget {
             child: Text('⭐⭐⭐', style: TextStyle(fontSize: 56))),
       ),
       Text(
-        lesson is LetterLesson ? wellDoneText(lesson as LetterLesson, outcome) : readingWellDone(outcome),
+        switch (lesson) {
+          final LetterLesson l => wellDoneText(l, outcome),
+          WritingLesson() => writingWellDone(outcome),
+          PlayGame() => playWellDone(outcome),
+          _ => readingWellDone(outcome),
+        },
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.bodyLarge,
       ),
       BigButton('Save and go home', large: true, onPressed: onSave),
+    ]);
+  }
+}
+
+/// First step of the letter pop game.
+class _PlayWelcome extends StatelessWidget {
+  final Cue cue;
+  final StepDone onDone;
+  const _PlayWelcome({required this.cue, required this.onDone});
+
+  @override
+  Widget build(BuildContext context) {
+    return ScreenBody(center: true, children: [
+      fullWidth(PromptBubble(cue)),
+      const ExcludeSemantics(child: Text('🦉🎈', style: TextStyle(fontSize: 96))),
+      BigButton("Let's play ▶", large: true, onPressed: () => onDone(const StepOutput())),
     ]);
   }
 }

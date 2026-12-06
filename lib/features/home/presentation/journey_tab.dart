@@ -5,7 +5,7 @@ import '../../../shared/widgets/screen_body.dart';
 import '../../learner/data/learner_models.dart';
 import '../../lessons/application/lesson_progress.dart';
 import '../../lessons/data/lessons.dart';
-import '../../lessons/data/reading.dart';
+import '../../lessons/data/letters.dart';
 
 /// Learning path: every lesson in teaching order. A lesson opens once the one before it was practised.
 class JourneyTab extends StatelessWidget {
@@ -36,9 +36,9 @@ class JourneyTab extends StatelessWidget {
                   ? const Color(0xFFC7D0EA)
                   : p.started
                       ? AppColors.green
-                      : l is ReadingLesson
-                          ? AppColors.teal
-                          : AppColors.blue,
+                      : l is LetterLesson
+                          ? AppColors.blue
+                          : AppColors.teal,
               current: l.id == next.lesson.id,
               badge: locked ? '🔒' : (p.started ? '✓' : null),
               onTap: locked ? null : () => onStartLesson(l.id),

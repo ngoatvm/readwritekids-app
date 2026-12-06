@@ -6,14 +6,16 @@ import '../../../../../shared/widgets/app_card.dart';
 import '../../../../../shared/widgets/big_button.dart';
 import '../../../../../shared/widgets/prompt_bubble.dart';
 import '../../../../../shared/widgets/screen_body.dart';
+import '../../../data/lessons.dart';
 import '../../../data/reading.dart';
 import '../step_support.dart';
 import 'word_tiles.dart';
 
-/// Reading step 2: Ollie models blending. Tap a word to hear its sounds, then the word. No evidence.
+/// Reading and writing step 2: Ollie models a word sound by sound. Tap a word to hear its sounds,
+/// then the word. No evidence.
 class ModelStep extends ConsumerStatefulWidget {
-  final ReadingLesson lesson;
-  final ReadingCues cues;
+  final WordLesson lesson;
+  final WordCues cues;
   final StepDone onDone;
   const ModelStep({super.key, required this.lesson, required this.cues, required this.onDone});
 
